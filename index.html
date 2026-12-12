@@ -218,7 +218,7 @@ nav .navcv:hover{color:#070b1a;background:#ffc66e}
 @media(max-width:1000px){.index{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .reel.bg .ticks button{flex:1;height:24px;padding:0;border:0;background:none;cursor:pointer}
 .reel.bg .ticks i{display:block}
-.reel.bg .sc.t3 .tile:nth-child(1){grid-area:1/1/4/3}.reel.bg .sc.t3 .tile:nth-child(2){grid-area:1/3/2/5}.reel.bg .sc.t3 .tile:nth-child(3){grid-area:2/3/4/5}
+.reel.bg .sc.t2 .tile:nth-child(1){grid-area:1/1/4/3}.reel.bg .sc.t2 .tile:nth-child(2){grid-area:1/3/4/5}.reel.bg .sc.t3 .tile:nth-child(1){grid-area:1/1/4/3}.reel.bg .sc.t3 .tile:nth-child(2){grid-area:1/3/2/5}.reel.bg .sc.t3 .tile:nth-child(3){grid-area:2/3/4/5}
 .reel.bg .cap strong{min-height:3.36em;font-size:22px}
 .hero.v2{margin-top:-57px}
 nav{background:rgba(7,11,26,.86)}
@@ -365,9 +365,9 @@ const REEL=[
 ["daily-checkpoints","The whole growth funnel, read in five minutes","15 min","snapshots"],
 ["clicks-vs-leads","Where paid traffic leaks between the click and the lead","r = 0.92","same-day clicks to leads"],
 ["brokerage-analytics","Which managers and clients drive turnover","71","managers compared"]];
-const PICK={"sales-call-intelligence": [1, 3, 2, 4], "supplier-risk-grading": [1, 3, 2, 4], "collection-tracker": [3, 1, 6, 2], "campaign-tracker": [1, 2, 3], "daily-checkpoints": [1, 3, 2], "clicks-vs-leads": [1, 3, 2, 4], "industry-signal": [1, 2, 3], "brokerage-analytics": [1, 2, 3, 4]};
+const PICK={"sales-call-intelligence": [1, 3, 2, 4], "supplier-risk-grading": [1, 3, 2, 4], "collection-tracker": [3, 1, 6, 2], "campaign-tracker": [1, 2, 3], "daily-checkpoints": [1, 3, 2], "clicks-vs-leads": [1, 3, 2, 4], "industry-signal": [1, 2], "brokerage-analytics": [1, 2, 3, 4]};
 const reel=$('reel'),by=Object.fromEntries(CASES.map(c=>[c.slug,c])),per=5500;
-reel.insertAdjacentHTML('afterbegin',REEL.map(([s],n)=>`<div class="sc${PICK[s].length<4?' t3':''}" aria-hidden="true">${PICK[s].map((i,q)=>`<div class="tile" style="--i:${q}"><img alt="" ${n?'data-src':'src'}="media/${s}/s${i}.webp"></div>`).join('')}</div>`).join(''));
+reel.insertAdjacentHTML('afterbegin',REEL.map(([s],n)=>`<div class="sc${PICK[s].length<4?' t'+PICK[s].length:''}" aria-hidden="true">${PICK[s].map((i,q)=>`<div class="tile" style="--i:${q}"><img alt="" ${n?'data-src':'src'}="media/${s}/s${i}.webp"></div>`).join('')}</div>`).join(''));
 const scs=[...reel.querySelectorAll('.sc')],load=n=>scs[n%scs.length].querySelectorAll('[data-src]').forEach(m=>{m.src=m.dataset.src;m.removeAttribute('data-src')});
 $('ticks').innerHTML=REEL.map(([s])=>`<button aria-label="Show ${esc(by[s].title)}"><i><b></b></i></button>`).join('');
 const ticks=[...$('ticks').children];let j=0,timer=null,playing=!still;
