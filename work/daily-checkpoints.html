@@ -1,0 +1,118 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Daily Check Points Hub, case study by Amitav Biswas</title><meta name="description" content="The whole funnel, from ad impression to paid sale, on one page before the morning stand-up."><meta property="og:type" content="article"><meta property="og:title" content="Daily Check Points Hub"><meta property="og:description" content="The whole funnel, from ad impression to paid sale, on one page before the morning stand-up."><meta property="og:image" content="https://biswasamitav.github.io/portfolio-v2/media/daily-checkpoints/film-poster.jpg"><meta property="og:url" content="https://biswasamitav.github.io/portfolio-v2/work/daily-checkpoints.html"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"><style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0d0f14,#e8ecf8);--mute:light-dark(#4a5163,#a3acc4);--co:#1240e0;--co2:light-dark(#1240e0,#7d97ff);--zone:light-dark(#f1f4ff,#111831);--line:light-dark(#dfe4f3,#26304f);--night:#070b1a;--nline:#1f2a4a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,60px)}h2{font-size:clamp(26px,3vw,38px);margin-bottom:8px}h3{font-size:18px}
+p{margin:0 0 12px;max-width:68ch}a{color:var(--co2)}
+img,video{max-width:100%;display:block}
+.band{padding-block:clamp(36px,5.5vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.kick{font:600 12px/1 Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--co2);margin-bottom:12px;display:block}
+.sub{color:var(--mute);font-size:18px;max-width:62ch}
+:focus-visible{outline:3px solid #ffb547;outline-offset:2px}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--night) 88%,transparent);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);color:#fff;border-bottom:1px solid var(--nline)}
+nav .wrap{display:flex;gap:4px 20px;align-items:center;padding:0 max(5vw,16px);height:56px;overflow-x:auto;scrollbar-width:none}
+nav a{color:#c9d2f0;text-decoration:none;font-size:14px;white-space:nowrap;flex:none}nav a:hover{color:#fff}
+nav b{font-family:"Space Grotesk";font-weight:600;color:#fff;margin-right:auto;flex:none}
+header.hero{background:var(--night);color:#e8ecf8;padding:clamp(28px,4vw,56px) max(5vw,16px) clamp(36px,5vw,72px)}
+header.hero .grp{color:#7d97ff}
+header.hero .sub{color:#a3acc4}
+.film{position:relative;margin-top:28px;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 30px 80px -30px #000c,0 0 0 1px #ffffff14}
+.film video{width:100%;aspect-ratio:16/9;object-fit:cover}
+.film .bar{position:absolute;left:0;right:0;bottom:0;height:3px;background:#ffffff1f}.film .bar i{display:block;height:100%;width:0;background:#7d97ff}
+.ctrls{position:absolute;right:12px;top:12px;display:flex;gap:8px}
+.ctrl{appearance:none;border:1px solid #ffffff33;background:#0b1024cc;color:#fff;border-radius:999px;min-width:40px;height:40px;padding:0 12px;font:600 14px Inter;cursor:pointer;backdrop-filter:blur(8px)}
+.ctrl:hover{background:#1a2550}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:#1f2a4a;border:1px solid #1f2a4a;border-radius:14px;overflow:hidden;margin-top:28px}
+.facts div{background:#0b1124;padding:18px 20px}.facts b{display:block;font:600 clamp(24px,2.6vw,34px)/1.1 "Space Grotesk";color:#fff;font-variant-numeric:tabular-nums}.facts span{color:#a3acc4;font-size:14px}
+/* carousel */
+.car{position:relative;margin-top:24px}
+.track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;border-radius:16px}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);background:var(--zone);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.slide figure{margin:0;background:#070b1a;display:grid;place-items:center;overflow:hidden}
+.slide img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform 6s ease-out}
+.figs .slide figure{background:#fff}.figs .slide img{object-fit:contain;padding:12px}.figs .slide{grid-template-columns:minmax(0,2.2fr) minmax(0,1fr)}.figs .thumbs button{background:#fff}
+.slide.on img{transform:scale(1.035)}
+.slide .txt{padding:clamp(20px,3vw,40px);display:flex;flex-direction:column;justify-content:center}
+.slide .no{font:600 13px Inter;color:var(--mute);font-variant-numeric:tabular-nums;margin-bottom:10px}
+.slide .tag{display:inline-block;align-self:flex-start;font:600 12px/1 Inter;letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;border-radius:999px;color:#0a0d18;margin-bottom:14px}
+.slide h3{font-size:clamp(20px,2.2vw,28px);margin-bottom:12px}
+.slide p{color:var(--mute)}
+.cnav{display:flex;align-items:center;gap:10px;margin-top:14px}
+.cnav .ctrl{background:var(--night)}
+.thumbs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1;padding:4px}
+.thumbs button{flex:none;width:92px;aspect-ratio:16/9;border-radius:8px;overflow:hidden;border:2px solid transparent;padding:0;cursor:pointer;opacity:.55;background:#000;transition:opacity .2s,border-color .2s}
+.thumbs button img{width:100%;height:100%;object-fit:cover;object-position:top}
+.thumbs button[aria-current=true]{opacity:1;border-color:var(--co2)}
+.prog{height:3px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:12px}.prog i{display:block;height:100%;width:0;background:var(--co2)}
+/* sections */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px)}
+ul.q{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}
+ul.q li{background:var(--zone);border:1px solid var(--line);border-radius:12px;padding:14px 16px 14px 44px;position:relative}
+ul.q li:before{content:"?";position:absolute;left:14px;top:13px;width:20px;height:20px;border-radius:50%;background:var(--co);color:#fff;font:700 12px/20px Inter;text-align:center}
+ul.b{padding-left:20px;margin:16px 0 0}ul.b li{margin-bottom:8px}
+.users{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:20px}
+.users div{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:var(--bg)}
+.users b{display:block;font:600 16px "Space Grotesk";margin-bottom:6px}.users span{color:var(--mute);font-size:15px}
+.arch{margin-top:24px;display:grid;gap:12px}
+.layer{display:grid;grid-template-columns:200px 1fr;gap:16px;align-items:stretch;position:relative}
+.layer+.layer:before{content:"";position:absolute;left:100px;top:-12px;height:12px;border-left:2px dashed var(--co2);opacity:.6}
+.lname{background:var(--night);color:#fff;border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;justify-content:center}
+.lname b{font:600 17px "Space Grotesk"}.lname small{color:#a3acc4;font-size:13px}
+.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.item{border:1px solid var(--line);background:var(--zone);border-radius:12px;padding:12px 14px;font-size:14.5px;color:var(--mute);transition:border-color .2s,transform .2s}
+.item:hover{border-color:var(--co2);transform:translateY(-2px)}
+.item b{display:block;color:var(--ink);font-size:15px;margin-bottom:4px}
+.tl{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none;counter-reset:t}
+.tl li{background:var(--night);color:#e8ecf8;border-radius:999px;padding:7px 13px;font-size:13.5px;font-variant-numeric:tabular-nums}
+.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:22px;counter-reset:s}
+.phase{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--zone)}
+.phase h3{margin-bottom:10px}.phase ol{margin:0;padding:0;list-style:none}
+.phase li{counter-increment:s;padding-left:34px;position:relative;margin-bottom:9px;font-size:14.5px;color:var(--mute)}
+.phase li:before{content:counter(s);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:7px;background:var(--co);color:#fff;font:600 12px/24px Inter;text-align:center}
+.fx{display:grid;gap:10px;margin-top:20px}
+.fx div{display:grid;grid-template-columns:220px 1fr;gap:14px;align-items:baseline;border-bottom:1px solid var(--line);padding:10px 0}
+.fx b{font-size:15px}.fx code{font:500 14.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--co2);white-space:normal}
+table{border-collapse:collapse;width:100%;margin-top:18px;font-size:15px}
+td{border-bottom:1px solid var(--line);padding:11px 4px}td:last-child{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.dec{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:20px}
+.dec div{border-left:3px solid var(--co2);padding:4px 0 4px 16px}.dec b{display:block;margin-bottom:4px}.dec span{color:var(--mute);font-size:15px}
+.note{margin-top:20px;font-size:14.5px;color:var(--mute);border:1px dashed var(--line);border-radius:12px;padding:12px 16px;max-width:none}
+.out{margin-top:22px;background:var(--night);color:#e8ecf8;border-radius:14px;padding:20px 22px;font-size:17px}.out b{display:block;color:#7d97ff;font:600 12px Inter;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.tags span{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13.5px}
+.cta{display:inline-flex;align-items:center;gap:8px;margin-top:18px;background:var(--co);color:#fff;text-decoration:none;border-radius:999px;padding:11px 18px;font-weight:600}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pn a{display:block;border:1px solid var(--line);border-radius:14px;padding:18px 20px;text-decoration:none;color:var(--ink)}
+.pn a:hover{border-color:var(--co2)}.pn small{color:var(--mute);display:block}.pn b{font:600 19px "Space Grotesk"}
+.pn a:last-child{text-align:right}
+footer{background:var(--night);color:#a3acc4;padding:28px max(5vw,16px);font-size:14px}footer a{color:#c9d2f0}
+.alt{background:var(--zone)}
+@media (max-width:860px){.slide{grid-template-columns:1fr}.slide figure{aspect-ratio:16/9}.two{grid-template-columns:1fr}.layer{grid-template-columns:1fr}.layer+.layer:before{left:24px}.fx div{grid-template-columns:1fr;gap:2px}.thumbs button{width:72px}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+.ba{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}.ba dl{margin:10px 0 0}.ba dt{font:600 13px Inter;color:var(--co2)}.ba dd{margin:2px 0 10px;font-size:15px;color:var(--mute)}.lim{margin-top:22px;font-size:15px;color:var(--mute)}.slide img{object-position:center}.slide figure{aspect-ratio:16/9}.figs .slide figure{aspect-ratio:auto}td{vertical-align:top}</style></head><body><nav><div class="wrap"><b><a href="../index.html#work" style="color:#fff">← Amitav Biswas</a></b><a href="#film">Film</a><a href="#tour">Tour</a><a href="#problem">Problem</a><a href="#how">How it works</a><a href="#data">Data</a><a href="#impact">Impact</a></div></nav><header class="hero" id="film"><div class="wrap"><span class="kick grp">Growth analytics · live, in daily use</span><h1>Daily Check Points Hub</h1><p class="sub" style="margin-top:14px">The whole funnel, from ad impression to paid sale, on one page before the morning stand-up.</p><div class="film"><video muted loop playsinline preload="metadata" poster="../media/daily-checkpoints/film-poster.jpg" aria-label="Daily Check Points Hub film"><source src="../media/daily-checkpoints/film.mp4" type="video/mp4"></video><div class="ctrls"><button class="ctrl" id="pp" aria-label="Play or pause film">▶</button><button class="ctrl" id="fs" aria-label="Full screen">⤢</button></div><div class="bar"><i></i></div></div><div class="facts"><div><b>9 + 2</b><span>team sheets and ad accounts joined</span></div><div><b>15 min</b><span>between page snapshots</span></div><div><b>17</b><span>data flows checked every hour</span></div><div><b>99.8% → 39.7%</b><span>of Google’s cell limit, no data lost</span></div></div></div></header><section class="band" id="tour"><div class="wrap"><span class="kick">Product tour</span><h2>3 screens from the real tool</h2><p class="sub">Use the arrows, swipe, or press ← →. Names on the screens, and amounts in the live tools, are covered.</p><div class="car " role="region" aria-roledescription="carousel" aria-label="Daily Check Points Hub tour" tabindex="0"><div class="track"><div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 3"><figure><img loading="eager" src="../media/daily-checkpoints/s1.webp" alt="Acquisition: reach, clicks, installs"></figure><div class="txt"><span class="no">01 / 03</span><span class="tag" style="background:#f87171">Acquisition</span><h3>Acquisition: reach, clicks, installs</h3><p>Each row is a metric, each column a day. Green and red mean better or worse in the direction that matters for that metric.</p></div></div><div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 3"><figure><img loading="lazy" src="../media/daily-checkpoints/s2.webp" alt="Registration: install to shop"></figure><div class="txt"><span class="no">02 / 03</span><span class="tag" style="background:#2dd4bf">Registration</span><h3>Registration: install to shop</h3><p>How many users register, how many create a shop, and which source is behind, marked in red beside its name.</p></div></div><div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 3"><figure><img loading="lazy" src="../media/daily-checkpoints/s3.webp" alt="Activation: calls, replies, sales"></figure><div class="txt"><span class="no">03 / 03</span><span class="tag" style="background:#4ade80">Activation</span><h3>Activation: calls, replies, sales</h3><p>Call answer rate, WhatsApp replies and sales per day. A red block shows which step slowed and when it began.</p></div></div></div><div class="cnav"><button class="ctrl pv" aria-label="Previous slide">←</button><button class="ctrl ap" aria-label="Pause slideshow">❚❚</button><button class="ctrl nx" aria-label="Next slide">→</button><div class="thumbs"><button aria-label="Go to slide 1"><img loading="lazy" src="../media/daily-checkpoints/s1-t.webp" alt=""></button><button aria-label="Go to slide 2"><img loading="lazy" src="../media/daily-checkpoints/s2-t.webp" alt=""></button><button aria-label="Go to slide 3"><img loading="lazy" src="../media/daily-checkpoints/s3-t.webp" alt=""></button></div></div><div class="prog"><i></i></div></div></div></section><section class="band alt" id="problem"><div class="wrap two"><div><span class="kick">The problem</span><h2>Questions it answers</h2><ul class="q"><li>Every morning began with six sheets and one question: how did yesterday go?</li><li>Install cost crept up and nobody noticed until the weekly meeting.</li><li>A team sheet stopped syncing and the numbers were eight days old.</li></ul></div><div><span class="kick">What I built</span><h2>The system</h2><ul class="b"><li>Meta ads, 9 team sheets and product data joined by date into acquisition, registration, activation and sales</li><li>Every cell shaded by the direction that matters for that metric</li><li>Hover any number to see how it is calculated</li><li>A snapshot every 15 minutes so the page opens quickly, and an hourly check that re-runs late syncs and restores lost triggers</li></ul></div></div></section><section class="band" id="how"><div class="wrap"><span class="kick">Architecture</span><h2>How it works</h2><p class="sub">Read top to bottom: where data starts, how it moves, and what people finally use.</p><div class="arch"><div class="layer"><div class="lname"><b>Source</b></div><div class="items"><div class="item"><b>Meta API</b>Ad spend and results.</div><div class="item"><b>Team sheets</b>Registration, activation and sales trackers.</div></div></div><div class="layer"><div class="lname"><b>Logic</b><small>Apps Script</small></div><div class="items"><div class="item"><b>Join by date</b>Every source on one daily grain.</div><div class="item"><b>Direction-aware shading</b>Green means better in the direction that matters.</div><div class="item"><b>Snapshots</b>Every 15 minutes, so the page opens instantly.</div></div></div><div class="layer"><div class="lname"><b>Outputs</b></div><div class="items"><div class="item"><b>Funnel hub</b>Acquisition, registration, activation, sales.</div><div class="item"><b>Audit</b>Hourly check that re-runs late syncs and restores triggers.</div></div></div></div></div></section><section class="band" id="data"><div class="wrap two"><div><span class="kick">Data</span><h2>What it runs on</h2><table><tr><td>Sources</td><td>9 team sheets, 2 Meta ad accounts, product database</td></tr><tr><td>History shown</td><td>60 days</td></tr><tr><td>Page snapshot</td><td>every 15 minutes</td></tr><tr><td>Sources update</td><td>live or every 1 to 2 hours</td></tr><tr><td>Data flows audited</td><td>17, every hour</td></tr></table></div><div><span class="kick">Design choices</span><h2>Why it is built this way</h2><div class="dec" style="grid-template-columns:1fr"><div><b>Show trust, not only numbers</b><span>The page says which number it doesn&#x27;t trust, and why.</span></div></div><p class="lim"><b>Known limits.</b> Some sources still depend on people filling a sheet. The page shows when they are late; it cannot fill them.</p></div></div></section><section class="band alt" id="impact"><div class="wrap"><span class="kick">Impact</span><h2>Who it helps, and how</h2><p class="sub">Replaced opening six sheets and Ads Manager every morning.</p><div class="users ba"><div><b>Leadership</b><dl><dt>Before</dt><dd>Waited for someone to collect yesterday’s numbers.</dd><dt>Now</dt><dd>Reads the funnel on one page, on a laptop or a phone.</dd><dt>Why it matters</dt><dd>A drop is seen the same morning, not at the weekly meeting.</dd></dl></div><div><b>Marketing lead</b><dl><dt>Before</dt><dd>Compared ad numbers and sign-ups in different files.</dd><dt>Now</dt><dd>Spend, installs, sign-ups and sales share one date line.</dd><dt>Why it matters</dt><dd>It is clear which step of the funnel to fix first.</dd></dl></div><div><b>Calling and WhatsApp leads</b><dl><dt>Before</dt><dd>Saw only their own sheet.</dd><dt>Now</dt><dd>See their step beside the steps before and after it.</dd><dt>Why it matters</dt><dd>Follow-up starts where leads are being lost.</dd></dl></div><div><b>Data team</b><dl><dt>Before</dt><dd>Found out about a broken feed when someone complained.</dd><dt>Now</dt><dd>A check every hour re-runs late feeds and says which number is not fresh.</dd><dt>Why it matters</dt><dd>People can trust the page, or see exactly why not.</dd></dl></div></div><div class="out"><b>What is measured so far</b>Time saved per morning has not been timed yet, so no hours are claimed here.</div><div class="tags"><span>Google Apps Script</span><span>Google Sheets</span><span>Meta Marketing API</span><span>Metabase</span><span>JavaScript</span></div></div></section><section class="band"><div class="wrap pn"><a href="campaign-tracker.html"><small>← Previous</small><b>Campaign Performance Tracker</b></a><a href="clicks-vs-leads.html"><small>Next →</small><b>Clicks vs Leads</b></a></div></section><footer><div class="wrap">Amitav Biswas, analytics engineer · <a href="../index.html">Portfolio</a> · <a href="../index.html#contact">Contact</a> · Names on the screens, and amounts in the live tools, are covered.</div></footer><script>
+{const v=document.querySelector('.film video'),bar=document.querySelector('.film .bar i'),pp=document.getElementById('pp');
+ const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(v){const set=()=>pp.textContent=v.paused?'▶':'❚❚';v.addEventListener('play',set);v.addEventListener('pause',set);
+  v.addEventListener('timeupdate',()=>bar.style.width=(v.duration?v.currentTime/v.duration*100:0)+'%');
+  pp.onclick=()=>v.paused?v.play():v.pause();document.getElementById('fs').onclick=()=>(v.requestFullscreen||v.webkitEnterFullscreen||(()=>{})).call(v);
+  if(!still)v.play().catch(()=>{});set();}
+ document.querySelectorAll('.car').forEach(car=>{const tr=car.querySelector('.track'),sl=[...tr.children],th=[...car.querySelectorAll('.thumbs button')],pg=car.querySelector('.prog i'),ap=car.querySelector('.ap');
+  let i=0,auto=!still,t0=performance.now(),D=6500,seen=false;
+  const go=(n,user)=>{i=(n+sl.length)%sl.length;tr.scrollTo({left:sl[i].offsetLeft-tr.offsetLeft,behavior:still?'auto':'smooth'});mark();t0=performance.now();if(user)stop();};
+  const mark=()=>{sl.forEach((s,k)=>s.classList.toggle('on',k===i));th.forEach((b,k)=>b.setAttribute('aria-current',k===i));const tb=th[i]&&th[i].parentNode;if(tb)tb.scrollTo({left:th[i].offsetLeft-tb.offsetLeft-tb.clientWidth/2+th[i].offsetWidth/2,behavior:still?'auto':'smooth'});};
+  const stop=()=>{auto=false;ap.textContent='▶';ap.setAttribute('aria-label','Play slideshow');pg.style.width='0'};
+  ap.onclick=()=>{auto=!auto;ap.textContent=auto?'❚❚':'▶';ap.setAttribute('aria-label',auto?'Pause slideshow':'Play slideshow');t0=performance.now()};
+  if(!auto)stop();
+  car.querySelector('.pv').onclick=()=>go(i-1,1);car.querySelector('.nx').onclick=()=>go(i+1,1);
+  th.forEach((b,k)=>b.onclick=()=>go(k,1));
+  car.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight'){go(i+1,1);ev.preventDefault()}if(ev.key==='ArrowLeft'){go(i-1,1);ev.preventDefault()}});
+  let st;tr.addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(()=>{const n=Math.round((tr.scrollLeft)/(sl[0].offsetWidth+16));if(n!==i){i=n;mark();}},90)});
+  tr.addEventListener('pointerdown',()=>stop());tr.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)>Math.abs(e.deltaY))stop()},{passive:true});
+  let hover=false;car.addEventListener('mouseenter',()=>hover=true);car.addEventListener('mouseleave',()=>hover=false);car.addEventListener('focusin',()=>hover=true);car.addEventListener('focusout',()=>hover=false);
+  new IntersectionObserver(es=>seen=es[0].isIntersecting,{threshold:.35}).observe(car);
+  const tick=now=>{if(auto&&seen&&!hover&&!document.hidden){const p=(now-t0)/D;pg.style.width=Math.min(p,1)*100+'%';if(p>=1)go(i+1)}else t0=now-(parseFloat(pg.style.width)||0)/100*D;requestAnimationFrame(tick)};
+  mark();requestAnimationFrame(tick);});}
+</script></body></html>

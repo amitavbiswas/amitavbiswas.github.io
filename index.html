@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amitav Biswas, Analytics Engineer</title>
+<meta name="description" content="Amitav Biswas, analytics engineer. Seven live data and AI systems for sales, marketing and lending teams, and one practice project, each with a film and a case study.">
+<meta property="og:type" content="website"><meta property="og:title" content="Amitav Biswas, Analytics Engineer"><meta property="og:description" content="Data and AI systems that tell a team what to fix every morning. Seven live systems and one practice project, each with a film and a case study."><meta property="og:image" content="https://biswasamitav.github.io/portfolio-v2/media/hero/share.jpg"><meta property="og:url" content="https://biswasamitav.github.io/portfolio-v2/"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#070b1a">
+<link rel="canonical" href="https://biswasamitav.github.io/portfolio-v2/"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Amitav Biswas", "jobTitle": "Analytics Engineer", "url": "https://biswasamitav.github.io/portfolio-v2/", "address": {"@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD"}, "sameAs": ["https://www.linkedin.com/in/amitavbiswas", "https://github.com/BiswasAmitav"], "knowsAbout": ["Analytics engineering", "SQL", "Power BI", "Metabase", "Google Apps Script", "Applied AI"]}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231240e0'/%3E%3Cpath d='M7 23 13 9h3l6 14h-3.600l-1.300-3.300h-5.300L10.500 23zm5.900-6.200h3.200l-1.600-4.200zM23 12h3v11h-3z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion with work underneath: a product launch page whose every claim is backed by a working screen
+   IDEA a screening room: each system is premiered as a short film, with its spec sheet beside the screen
+   PICTURE a full-width dark screen playing a showreel of the real tools, slow push-ins and crossfades
+   COLOUR night ink #070b1a for screens, white sheet for reading, cobalt #1240e0 leading, green and red only as data
+   TYPE Space Grotesk 600 display + Inter text
+   LAYOUT laptop: title and figures across the top, the screen full width beneath; phone: title, screen, buttons, figures */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0d0f14,#e8ecf8);--mute:light-dark(#4a5163,#a3acc4);--co:#1240e0;--co2:light-dark(#1240e0,#7d97ff);--zone:light-dark(#f1f4ff,#111831);--line:light-dark(#dfe4f3,#26304f);--night:#070b1a;--nline:#1f2a4a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,56px)}h2{font-size:clamp(28px,3.2vw,40px)}h3{font-size:19px}
+p{margin:0 0 12px;max-width:68ch}a{color:var(--co2)}
+img,video{max-width:100%;display:block}
+.band{padding-block:clamp(32px,5vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+:focus-visible{outline:3px solid #ffb547;outline-offset:2px}
+nav{position:sticky;top:0;z-index:20;color:#fff;border-bottom:1px solid transparent;transition:background .25s,border-color .25s}nav.solid{background:rgba(7,11,26,.96);border-color:var(--nline)}nav a.cv{color:#fff;font-weight:600}
+nav .wrap{display:flex;gap:4px 22px;align-items:center;padding:0;height:56px}nav{padding:0 max(5vw,16px)}
+nav b{font-family:"Space Grotesk";font-size:17px;margin-right:auto;white-space:nowrap;flex:none}
+nav .links{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;color:#c9d2ef;text-decoration:none;font-size:15px;padding:16px 0;white-space:nowrap}
+nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid transparent;cursor:pointer;white-space:nowrap}
+.btn.p{background:var(--co);color:#fff}.btn.p:hover{background:#0d33bd}
+.btn.s{border-color:currentColor;color:inherit;background:transparent}
+.hero{position:relative;isolation:isolate;background:var(--night);color:#fff;padding:0 max(5vw,16px);margin-top:-57px;min-height:max(100svh,660px);display:flex;overflow:hidden}
+.hero>.wrap{position:relative;z-index:3;width:100%;display:flex;flex-direction:column;padding-top:clamp(96px,15svh,170px)}
+.hero h1{font-size:clamp(38px,4.6vw,68px);line-height:1.02;max-width:14ch}
+.hero h1,.hero .intro,.now strong{text-shadow:0 1px 14px rgba(7,11,26,.85)}.hero .intro{color:#e6ebfa;font-size:clamp(16px,1.25vw,19px);max-width:46ch;margin:20px 0 0}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hero .btn.s{background:rgba(7,11,26,.6);border-color:rgba(255,255,255,.55)}
+.bg,.bg .sc,.hero::before{position:absolute;inset:0}
+.bg{z-index:0}
+.bg .sc{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:repeat(10,minmax(0,1fr));gap:10px;opacity:0;visibility:hidden;transition:opacity .9s ease,visibility 0s .9s}
+.bg .sc.on{opacity:1;visibility:visible;transition:opacity .9s ease}
+.bg .tile{overflow:hidden;border-radius:12px;background:#111831}
+.bg .tile:nth-child(1){grid-area:1/7/11/13}.bg .tile:nth-child(2){grid-area:1/1/11/7}
+.bg img{width:100%;height:100%;object-fit:cover;object-position:top left}
+.bg img{transform:scale(1.14)}.bg .sc.on img{animation:px 8s linear both}.bg .sc.on .tile:nth-child(2) img{animation-name:py}
+@keyframes px{from{transform:scale(1.14) translateX(5%)}to{transform:scale(1.14) translateX(-5%)}}@keyframes py{from{transform:scale(1.14) translateY(5%)}to{transform:scale(1.14) translateY(-5%)}}
+.hero::before{content:"";z-index:1;pointer-events:none;background:linear-gradient(0deg,rgba(7,11,26,.96) 0,rgba(7,11,26,.88) 22%,rgba(7,11,26,0) 40%),linear-gradient(90deg,rgba(7,11,26,.84) 0,rgba(7,11,26,.8) 49%,rgba(7,11,26,.3) 54%,rgba(7,11,26,.08) 100%),linear-gradient(180deg,rgba(7,11,26,.9) 0,rgba(7,11,26,0) 16%)}
+.now{margin-top:auto;padding-top:36px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 32px;align-items:end}
+.now small{display:block;color:#a9bbff;font-size:14px;font-weight:500}
+.now strong{display:block;font:600 clamp(19px,1.9vw,26px)/1.2 "Space Grotesk";min-height:1.2em;margin-top:4px}
+.now .row{display:flex;gap:10px;align-items:center}
+.now .stat{font-size:13px;line-height:1.3;color:#ffcf87;text-align:right;margin-right:8px}.now .stat b{display:block;font:700 24px/1 "Space Grotesk";color:#ffb547;white-space:nowrap}
+.ticks{display:flex;gap:6px;margin-top:6px}
+.ticks button{flex:1;height:24px;padding:0;border:0;background:none;cursor:pointer}
+.ticks i{display:block;height:3px;border-radius:2px;background:rgba(255,255,255,.26);overflow:hidden}
+.ticks b{display:block;height:100%;width:0;background:#fff}.ticks .done b{width:100%}.ticks .now-on b{animation:fill var(--d,6s) linear forwards}
+@keyframes fill{to{width:100%}}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.figs div{padding:16px 14px 18px 0}
+.figs b{display:block;font:600 clamp(24px,2.6vw,32px)/1.1 "Space Grotesk";white-space:nowrap}
+.figs span{font-size:13px;color:#98a3c7;display:block;margin-top:4px;line-height:1.4}
+.ctrl{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(7,11,26,.55);color:#fff;display:inline-grid;place-items:center;cursor:pointer;font-size:15px}
+.ctrl:hover{background:rgba(255,255,255,.14)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 56px;align-items:end;margin-bottom:28px}
+.note{font-size:14px;color:var(--mute)}
+.case{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 56px;align-items:center;padding-block:clamp(36px,5vw,64px);border-top:1px solid var(--line)}
+.case:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}.case:nth-child(even) .media{order:2}
+.case details{margin-top:16px;border-block:1px solid var(--line)}.case summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:46px;font-weight:600;font-size:15px}.case summary::-webkit-details-marker{display:none}.case summary::after{content:"+";font:500 22px/1 "Space Grotesk";color:var(--co2)}.case details[open] summary::after{content:"\2212"}.case details>:last-child{margin-bottom:16px}
+.case h3{font-size:clamp(24px,2.6vw,32px);margin:6px 0 10px}
+.grp{font-size:14px;font-weight:600;color:var(--co2)}
+.lead2{font-size:17px;color:var(--mute)}
+.screen{position:relative;border-radius:14px;overflow:hidden;background:var(--night);aspect-ratio:16/9;box-shadow:0 1px 0 var(--line),0 18px 40px -24px rgba(7,11,26,.55)}
+.screen video,.screen>img{width:100%;height:100%;object-fit:cover}
+.screen .bar{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.15)}.screen .bar i{display:block;height:100%;width:0;background:#7d97ff}
+.screen .tools{position:absolute;right:12px;bottom:14px;display:flex;gap:8px;opacity:0;transition:opacity .2s}
+.screen:hover .tools,.screen:focus-within .tools,.screen.paused .tools{opacity:1}
+.strip{display:flex;gap:8px;margin-top:10px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.strip button{flex:0 0 calc((100% - 40px)/6);min-width:84px;aspect-ratio:16/9;padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;cursor:zoom-in;background:var(--night)}
+.strip button:hover{border-color:var(--co2)}
+.strip img{width:100%;height:100%;object-fit:cover;object-position:top}
+.spec h4{font:600 13px Inter;color:var(--mute);margin:18px 0 8px}
+.spec ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.spec li{position:relative;padding-left:18px;font-size:15px;line-height:1.5}
+.spec li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:2px;background:var(--co2)}
+.spec .q li{padding:10px 12px;background:var(--zone);border-radius:8px}.spec .q li::before{display:none}
+.deep{display:inline-flex;margin-top:18px;background:var(--co);color:#fff;text-decoration:none;border-radius:999px;padding:10px 16px;font-weight:600;font-size:15px}.deep:hover{background:#0d34c0}
+.out{margin-top:18px;padding:14px 16px;border-left:3px solid var(--co2);background:var(--zone);border-radius:0 8px 8px 0;font-size:15px}
+.out b{display:block;font-size:13px;color:var(--co2);margin-bottom:2px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tags span{font-size:13px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--mute)}
+.zone{background:var(--zone)}
+.ax{margin-top:28px;border:1px solid var(--line);border-radius:18px;background:var(--bg);overflow:hidden}
+.ax .tabs{display:flex;gap:6px;padding:10px;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none;background:var(--zone)}
+.ax .tabs button{flex:none;appearance:none;border:1px solid transparent;background:none;color:var(--mute);font:600 14px Inter;padding:9px 14px;border-radius:999px;cursor:pointer;position:relative;overflow:hidden}
+.ax .tabs button[aria-selected=true]{background:var(--night);color:#fff}
+.ax .tabs button i{position:absolute;left:14px;right:14px;bottom:4px;height:2px;border-radius:2px;background:#ffffff30;display:none}
+.ax .tabs button[aria-selected=true] i{display:block}.ax .tabs button i b{display:block;height:100%;width:0;background:#ffb547}
+.ax .vp{overflow:hidden}
+.ax .rail{display:flex;transition:transform .7s cubic-bezier(.65,0,.35,1)}
+.ax .sl{flex:0 0 100%;padding:clamp(16px,2.5vw,28px);display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-content:start;opacity:.25;transition:opacity .7s}
+.ax .sl.on{opacity:1}
+.ax .sl h3{font-size:22px;margin-bottom:4px}.ax .sl .lede{color:var(--mute);font-size:15px;margin-bottom:10px}
+.ax svg{width:100%;display:block;overflow:visible;font:500 13px Inter}
+.ax .nd rect{fill:var(--bg);stroke:var(--line);stroke-width:1.2;transition:stroke .2s,fill .2s}
+.ax .nd text{fill:var(--ink)}.ax .nd text.s{fill:var(--mute);font-size:11.5px;font-weight:400}
+.ax .nd{cursor:pointer;outline:none}
+.ax .nd:hover rect,.ax .nd:focus-visible rect{stroke:var(--co2)}
+.ax .nd.sel rect{fill:var(--co);stroke:var(--co)}.ax .nd.sel text{fill:#fff}
+.ax .lh{fill:var(--mute);font:600 11px Inter;letter-spacing:.1em;text-transform:uppercase}
+.ax .lh2{fill:var(--mute);font-size:11px}
+.ax .eg{fill:none;stroke:var(--co2);stroke-width:1.6;opacity:.28;transition:opacity .25s}
+.ax .fl{fill:none;stroke:var(--co2);stroke-width:2;stroke-dasharray:5 11;opacity:.75;animation:dash 1.1s linear infinite}
+.ax .fl.hot,.ax .eg.hot{opacity:1;stroke:#ffb547}.ax .dim{opacity:.08!important}
+@keyframes dash{to{stroke-dashoffset:-16}}
+.ax .tk{fill:#ffb547}
+.ax .det{border-top:1px solid var(--line);padding-top:16px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:4px 24px;min-height:72px}.ax .det small{grid-column:1}.ax .det h4{grid-column:1;margin-top:2px}.ax .det p{grid-column:2;grid-row:1/span 3;margin:0}.ax .det .hint{display:none}
+.ax .det small{color:var(--co2);font:600 11px Inter;letter-spacing:.12em;text-transform:uppercase}
+.ax .det h4{font:600 20px/1.2 "Space Grotesk";margin:6px 0 8px}.ax .det p{font-size:15px;color:var(--mute)}
+.ax .det .hint{font-size:13px;color:var(--mute);border-top:1px dashed var(--line);padding-top:10px;margin-top:14px}
+.ax .foot{display:flex;align-items:center;gap:10px;padding:0 clamp(16px,2.5vw,28px) 18px}
+.ax .foot .ctrl{background:var(--night)}.ax .foot span{color:var(--mute);font-size:13px;margin-left:auto}
+@media(max-width:700px){.ax .det{grid-template-columns:1fr}.ax .det p{grid-column:1;grid-row:auto}}
+@media(prefers-reduced-motion:reduce){.ax .fl{animation:none}.ax .rail{transition:none}.ax .tk{display:none}}
+svg text{font:14px Inter,sans-serif;fill:var(--ink)}
+.stories{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px}
+.stories article{padding:18px 0;border-top:2px solid var(--ink)}
+.stories b{display:block;font:600 28px/1.1 "Space Grotesk";color:var(--co2);margin-bottom:8px;white-space:nowrap}
+.stories p{font-size:15px}
+.tl div{display:grid;grid-template-columns:11em minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+.tl time{font-weight:600;white-space:nowrap}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 36px}
+.skills p{font-size:15px;margin-top:6px}
+.skills div.hl{grid-column:span 2;background:var(--night);color:#e8ecf8;border-radius:14px;padding:20px 22px}.skills div.hl p{color:#c9d2f0;max-width:none}.skills div.hl h3{color:#fff}
+footer{background:var(--night);color:#c3cbe6}footer a{color:#fff}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px}
+dialog{border:0;padding:0;background:transparent;max-width:min(1400px,96vw);width:100%}
+dialog::backdrop{background:rgba(3,5,12,.9)}
+dialog img{width:100%;border-radius:10px}
+dialog .row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;color:#c3cbe6;font-size:15px}
+@media(max-width:1000px){.stories{grid-template-columns:repeat(2,minmax(0,1fr))}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.case,.case:nth-child(even),.head,.two{grid-template-columns:minmax(0,1fr)}.case:nth-child(even) .media{order:0}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){nav b{font-size:16px}nav .links{gap:16px;-webkit-mask:linear-gradient(90deg,#000 85%,transparent);mask:linear-gradient(90deg,#000 85%,transparent)}.hero::before{background:linear-gradient(180deg,rgba(7,11,26,.9) 0,rgba(7,11,26,.82) 50%,#070b1a 86%)}.hero>.wrap{padding-top:92px}.bg{bottom:22%}.bg .tile:nth-child(1){grid-area:1/1/7/13}.bg .tile:nth-child(2){grid-area:7/1/11/13}.now{grid-template-columns:minmax(0,1fr)}.now strong{min-height:3.6em}.now .stat{text-align:left;margin-right:auto}.ticks button{height:32px}.stories,.skills{grid-template-columns:minmax(0,1fr)}.tl div{grid-template-columns:minmax(0,1fr);gap:2px}.strip button{flex-basis:30%}.fig{min-height:430px}.screen .tools{opacity:1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bg .sc.on img{animation:none}.bg .sc{transition:none}.ticks .now-on b{animation:none;width:100%}.tok{display:none}}
+.imp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.imp article{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px}.imp dl{margin:14px 0 0}.imp dt{font:600 13px Inter;color:var(--co2)}.imp dd{margin:2px 0 12px;font-size:15px}.imp article>p{font-size:14px;margin:0;border-top:1px solid var(--line);padding-top:12px}.imp+.out{background:var(--bg);margin-top:24px}.badge{color:var(--mute);font-weight:500}
+@media(max-width:1000px){.imp{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.imp{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap"><b><a href="#" style="color:#fff;padding:0">Amitav Biswas</a></b><div class="links"><a href="#how">How I build</a><a href="#work">Work</a><a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a><a class="cv" href="Amitav_Biswas_Analytics_Engineer_Resume.pdf">Resume</a></div></div></nav>
+
+<header class="hero"><div class="bg" id="bg" aria-hidden="true"></div><div class="wrap">
+ <h1>Data and AI systems that tell a team what to fix every morning.</h1>
+ <p class="intro">I’m Amitav, an analytics engineer in Dhaka, open to remote and relocation. I build the pipeline, the rules, the checked AI layer and the page a team opens every morning.</p>
+ <div class="ctas"><a class="btn p" href="#work">See the work</a><a class="btn s" href="Amitav_Biswas_Analytics_Engineer_Resume.pdf">Resume (PDF)</a></div>
+ <div class="now" role="group" aria-label="System shown in the background"><div><small id="rg"></small><strong id="rt"></strong></div>
+  <div class="row"><span class="stat"><b id="rk"></b><span id="rs"></span></span><a class="btn s" id="rl" href="#work">Open case study</a><button class="ctrl" id="rp" aria-label="Pause background">❚❚</button></div></div>
+ <div class="ticks" id="ticks"></div>
+ <div class="figs">
+  <div><b>7</b><span>systems in daily use at a fintech, built in my current role</span></div>
+  <div><b>600M+</b><span>ERP records a month moved through pipelines at PRAN-RFL</span></div>
+  <div><b>651</b><span>automated checks behind the sales call system</span></div>
+  <div><b>1 GB → 86 MB</b><span>peak memory of a failing query after I rebuilt it</span></div>
+ </div>
+</div></header>
+
+<section class="band zone" id="how"><div class="wrap">
+ <div class="head"><h2>How I build: architecture you can click through</h2><p class="note">The whole route and three of the systems, drawn layer by layer. Click any block to see what it does, or hover it to light up its connections.</p></div>
+ <div class="ax" id="ax" role="region" aria-roledescription="carousel" aria-label="Architecture of my systems">
+  <div class="tabs" role="tablist" id="axt"></div>
+  <div class="vp"><div class="rail" id="axr"></div></div>
+  <div class="foot"><button class="ctrl" id="axp" aria-label="Previous diagram">←</button><button class="ctrl" id="axa" aria-label="Pause diagrams">❚❚</button><button class="ctrl" id="axn" aria-label="Next diagram">→</button><span>Click any block. Moving dashes show which way data flows.</span></div>
+ </div>
+ <div class="stories" style="margin-top:36px">
+  <article><b>99.8%</b><p>A sheet was one step from Google’s 10M-cell limit, which would have broken every report reading it. I trimmed it to 39.7% with no data lost.</p></article>
+  <article><b>8 days</b><p>A sync had failed in silence because two scripts used the same variable name. I fixed it, and an hourly check now restarts late jobs.</p></article>
+  <article><b>41 → 40.8</b><p>An AI summary called a fall a rise. Now code checks every number and drops any sentence that contradicts the data.</p></article>
+  <article><b>1,044 → 203</b><p>Temporary tables on a shared production MySQL after restructuring a risk scorecard that kept failing. Peak memory 1 GB to 86 MB.</p></article>
+ </div>
+</div></section>
+
+<section class="band" id="work"><div class="wrap">
+ <div class="head"><h2>Seven live systems and one practice project</h2><p class="note">Every screen is a recording of the real tool, not a mock-up. Names on the screens, and amounts in the live tools, are covered. Open any screen full size.</p></div>
+ <div id="cases"></div>
+</div></section>
+
+<section class="band zone" id="impact"><div class="wrap">
+ <div class="head"><h2>Who it helps, and how it supports sales</h2><p class="note">What each team did before, what it has now, and why that matters for growth.</p></div>
+ <div class="imp"><article><h3>Sales</h3><dl><dt>Before</dt><dd>A manager could listen to a few calls out of thousands.</dd><dt>Now</dt><dd>Open shops sorted hot, warm and cold, with the reason and next step. 11 agent gaps, each linked to the call.</dd><dt>Why it matters for growth</dt><dd>The likeliest buyers are called first, with the right answer ready.</dd></dl><p><a href="work/sales-call-intelligence.html">Sales Call Intelligence</a> · <a href="work/clicks-vs-leads.html">Clicks vs Leads</a></p></article><article><h3>Marketing</h3><dl><dt>Before</dt><dd>70+ ads checked one by one. Fatigue noticed after cost had doubled.</dd><dt>Now</dt><dd>At most six actions a day, with the cause and a warning about four days ahead.</dd><dt>Why it matters for growth</dt><dd>Budget leaves tired ads sooner, and a new ad can be ready in time.</dd></dl><p><a href="work/campaign-tracker.html">Campaign Performance Tracker</a> · <a href="work/clicks-vs-leads.html">Clicks vs Leads</a></p></article><article><h3>Content and product</h3><dl><dt>Before</dt><dd>Topics and features chosen by feel.</dd><dt>Now</dt><dd>51 customer pain points ranked weekly, in customers’ own words, each tied to a feature.</dd><dt>Why it matters for growth</dt><dd>Ads, posts and features answer what shops really ask for.</dd></dl><p><a href="work/sales-call-intelligence.html">Sales Call Intelligence</a></p></article><article><h3>Lending and collections</h3><dl><dt>Before</dt><dd>Limits and call order decided from memory.</dd><dt>Now</dt><dd>A grade, a reason and one action per supplier, plus a ranked call list every four hours.</dd><dt>Why it matters for growth</dt><dd>Late money is chased first, and reliable suppliers can be offered more credit.</dd></dl><p><a href="work/supplier-risk-grading.html">Supplier Risk Grading</a> · <a href="work/collection-tracker.html">Collection Tracker</a></p></article><article><h3>Field and growth</h3><dl><dt>Before</dt><dd>Areas and industries picked by habit.</dd><dt>Now</dt><dd>88,000+ sign-ups and daily activity by industry and district.</dd><dt>Why it matters for growth</dt><dd>Effort can go to segments that grow, and to shops that signed up and went quiet.</dd></dl><p><a href="work/industry-signal.html">Industry Signal</a></p></article><article><h3>Leadership and finance</h3><dl><dt>Before</dt><dd>Six sheets, two ad accounts and reports that did not agree.</dd><dt>Now</dt><dd>One page each morning, and collection totals that match the main system.</dd><dt>Why it matters for growth</dt><dd>Problems are raised the same day, with no second check.</dd></dl><p><a href="work/daily-checkpoints.html">Daily Check Points Hub</a> · <a href="work/collection-tracker.html">Collection Tracker</a></p></article></div>
+ <div class="out"><b>What the calls show so far</b>Shops where the agent explained payment options bought 69.0% of the time, against 61.3% where nobody did. This is a pattern in recorded calls, not proof of cause. The effect on total sales is still being measured, so no revenue figure is claimed here.</div>
+</div></section>
+
+<section class="band" id="experience"><div class="wrap">
+ <h2 style="margin-bottom:24px">Experience</h2>
+ <div class="tl">
+  <div><time>Sep 2026 – now</time><p><b>BI and Data Analyst (Sr. Executive), fintech for small businesses, Dhaka.</b> The seven live systems above, for management, lending, partnerships, sales, marketing and the contact centre. 15+ dashboards in the first seven weeks.</p></div>
+  <div><time>May – Jul 2026</time><p><b>Data Analyst, Analytics Engineering, PRAN-RFL Group.</b> Talend ETL from live MySQL ERP to SQL Server, 600M+ records a month; SSAS Tabular models behind leadership Power BI; execution-plan tuning.</p></div>
+  <div><time>Jul 2025 – Mar 2026</time><p><b>Executive MIS, Automation Project Lead, Shatarupa Group.</b> The group's first central analytics framework across 13 functions; 120+ reports automated; production, inventory and procurement dashboards.</p></div>
+  <div><time>Nov 2023 – Feb 2025</time><p><b>Data Analyst & BI Specialist, IndoorTex.</b> Sales, logistics and leadership dashboards; delivery-time tracking; segmentation and sentiment analysis.</p></div>
+ </div>
+</div></section>
+
+<section class="band zone" id="skills"><div class="wrap">
+ <h2 style="margin-bottom:8px">Toolkit</h2><p class="note" style="margin-bottom:24px">Enterprise tools where the company has them. Where it doesn’t, the same systems on tools it already has.</p>
+ <div class="skills">
+  <div class="hl"><h3>Zero-licence BI and automation</h3><p>Google Sheets, Excel and Google Apps Script used as a full stack: scheduled API fetchers, self-repairing triggers, email alerts and web-app dashboards, with no new software to buy. The call-intelligence, risk and marketing systems here all run this way.</p></div>
+  <div><h3>Spreadsheets at scale</h3><p>Google Sheets: QUERY, ARRAYFORMULA, IMPORTRANGE, 400K-row tables kept under the 10M-cell limit. Excel: Power Query, Power Pivot, pivot tables, XLOOKUP, dynamic arrays, MIS report packs</p></div>
+  <div><h3>Data engineering</h3><p>SQL (MySQL 8, SQL Server, window functions, execution plans), Python (Pandas, NumPy), Talend ETL, data modelling, JavaScript and Apps Script pipelines with retries and alerts</p></div>
+  <div><h3>BI and visualisation</h3><p>Power BI, DAX, Power Query, SSAS Tabular, Metabase, custom web dashboards in HTML, CSS and JavaScript</p></div>
+  <div><h3>Applied AI</h3><p>LLM integration, prompt and guardrail design, output verification, Bangla text rules, topic mining</p></div>
+  <div><h3>Quality</h3><p>Node.js test harnesses, Playwright and headless Chrome, reconciliation against systems of record, privacy scrubbing</p></div>
+  <div><h3>Domains</h3><p>Credit risk and collections, ad and funnel analytics, sales-call analytics, manufacturing and FMCG</p></div>
+  <div><h3>Communication</h3><p>500,000+ YouTube views explaining technical topics; led 300+ international students from 60+ nations at Parul University (B.Tech CSE, 2023)</p></div>
+ </div>
+</div></section>
+
+<footer class="band" id="contact"><div class="wrap two">
+ <div><h2 style="color:#fff">Looking for an analytics engineer? Let’s talk.</h2><p style="margin-top:12px">Open to Analytics Engineer, BI Engineer and Senior Data Analyst roles, remote or with relocation.</p><div class="ctas"><a class="btn p" href="mailto:amitavbiswas0555@gmail.com">Email me</a><a class="btn s" style="color:#fff" href="https://www.linkedin.com/in/amitavbiswas/">LinkedIn</a></div></div>
+ <div><p>Email: <a href="mailto:amitavbiswas0555@gmail.com">amitavbiswas0555@gmail.com</a></p><p>LinkedIn: <a href="https://www.linkedin.com/in/amitavbiswas/">linkedin.com/in/amitavbiswas</a></p><p>GitHub: <a href="https://github.com/BiswasAmitav">github.com/BiswasAmitav</a></p><p>Dhaka, Bangladesh (UTC+6)</p></div>
+</div></footer>
+
+<dialog id="lb" aria-label="Screen, full size"><img id="lbi" alt=""><div class="row"><button class="ctrl" id="lbp" aria-label="Previous screen">←</button><span id="lbt"></span><button class="ctrl" id="lbn" aria-label="Next screen">→</button><button class="ctrl" id="lbx" aria-label="Close">✕</button></div></dialog>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CASES=[{"slug": "sales-call-intelligence", "group": "Applied AI", "title": "Sales Call Intelligence", "line": "Reads every recorded Bangla sales call overnight, so by 7 AM sales managers know why shops bought, why they did not, and who to call next.", "problems": ["Thousands of recorded calls a month and no manager with time to listen.", "A shop said no. Was it price, trust, or a follow-up nobody made?", "Which agent habits go with a sale, and which only sound good?"], "built": ["Joins calls, transcripts, product use, payments and the agent roster into one story per shop", "A Bangla rules engine: 11 needs, 51 pain points, 11 agent gaps and 19 objection replies", "An 11-page web app: pipeline, why bought, why not, objection handling, pain points, winning patterns, agent adoption", "The AI only writes sentences: code checks every number and drops lines that contradict the data. It never sees names, phone numbers or amounts", "One scheduler with retries and a rescue window. If a step fails, I get an email before anyone opens the page"], "outcome": "About 27,000 calls in every 15-day window are read, against the handful a manager could listen to.", "stack": ["SQL", "Metabase", "Google Apps Script", "JavaScript", "gpt-oss LLM", "Node.js tests", "Headless Chrome"], "n": 6, "live": true}, {"slug": "supplier-risk-grading", "group": "Credit risk", "title": "Supplier Risk Grading", "line": "Grades every supplier in a buy-now-pay-later book from A to D by how they really repay, and says what to do with each credit limit.", "problems": ["Which suppliers should get less credit today, and who should be called first?", "Two late payments this month: noise, or the start of a trend?", "Limits were changed with no reason anyone could check."], "built": ["An A to D grade from repayment history, days past due and how often a supplier pays late", "One action per supplier (raise, hold, reduce, collect, or stop and collect) with priority and confidence", "A supplier view with the verdict, the reasons, grade history, money owed and invoices by delay", "A hold rule, so a grade does not flip after one good day, and a cross-check against the collection tracker", "One light query on the shared MySQL: peak memory 1 GB to 86 MB, temporary tables 1,044 to 203"], "outcome": "Limits moved from memory and phone calls to a score, a written reason and one action per supplier.", "stack": ["MySQL 8", "Metabase", "Google Apps Script", "HTML, CSS, JavaScript"], "n": 4, "live": true}, {"slug": "collection-tracker", "group": "Lending operations", "title": "Collection Tracker", "line": "How a lending book is collecting, due date by due date, with one click into any day.", "problems": ["How much was due today, and how much came in?", "Is the late money one day late, or past ten?", "Leadership wants the health of the book in a minute."], "built": ["Due, paid on time, paid within three days and still pending for every due date", "Who paid when, stacked by days past due (on time, 1–3, 4–6, 7–9, 10+ days)", "On-time trend with a 7-day rolling line, overdue money over time and a calendar of every due date", "A day view that opens any date with its invoices, and a plain-English summary for leadership", "Totals matched to the main system: buckets add up on all 229 due dates"], "outcome": "Finance no longer needs a second check: the totals agree with the main system.", "stack": ["MySQL 8", "Metabase", "Google Apps Script", "HTML, CSS, JavaScript"], "n": 7, "live": true}, {"slug": "campaign-tracker", "group": "Paid media", "title": "Campaign Performance Tracker", "line": "Watches every ad, warns the team about four days before one is likely to wear out, and says why its cost changed.", "problems": ["Ads Manager flags fatigue after the cost has already doubled.", "An ad looks cheap on clicks but never brings a purchase.", "Cost per lead went up. Was it the audience, the creative or the auction?"], "built": ["Grades every ad against peers with the same goal, using the peer median", "Five fatigue signals plus frequency, and a 7-day click-rate forecast for early warning", "Cost per result split into reach cost, click rate and conversion, so every change has a named cause", "A creative gallery beside the numbers, a problems-and-fixes list, and a daily AI brief of at most six actions with the money at stake"], "outcome": "More than 70 creatives become at most six actions a day, each with a cause and the money at stake.", "stack": ["Meta Marketing API", "Google Apps Script", "Google Sheets", "JavaScript", "LLM brief with number checks"], "n": 3, "live": true}, {"slug": "daily-checkpoints", "group": "Growth analytics", "title": "Daily Check Points Hub", "line": "The whole funnel, from ad impression to paid sale, on one page before the morning stand-up.", "problems": ["Every morning began with six sheets and one question: how did yesterday go?", "Install cost crept up and nobody noticed until the weekly meeting.", "A team sheet stopped syncing and the numbers were eight days old."], "built": ["Meta ads, 9 team sheets and product data joined by date into acquisition, registration, activation and sales", "Every cell shaded by the direction that matters for that metric", "Hover any number to see how it is calculated", "A snapshot every 15 minutes so the page opens quickly, and an hourly check that re-runs late syncs and restores lost triggers"], "outcome": "Replaced opening six sheets and Ads Manager every morning.", "stack": ["Google Apps Script", "Google Sheets", "Meta Marketing API", "Metabase", "JavaScript"], "n": 3, "live": true}, {"slug": "clicks-vs-leads", "group": "Funnel diagnostics", "title": "Clicks vs Leads", "line": "Follows paid clicks into WhatsApp leads, calls and sales, so it is clear where they are lost.", "problems": ["Which campaigns pay for clicks that never become leads?", "Marketing and sales counted leads differently.", "Which paid leads were never followed up?"], "built": ["Paid clicks joined to WhatsApp leads, calls and payments by campaign, team and agent", "Lead counts matched to the sales desk’s own report rules", "Key insights written for each period, and every number explains its formula on hover", "Date, campaign, team and agent filters on one screen"], "outcome": "Marketing and sales read the same lead number.", "stack": ["Meta Marketing API", "Google Apps Script", "Google Sheets", "JavaScript"], "n": 4, "live": true}, {"slug": "industry-signal", "group": "Market growth", "title": "Industry Signal", "line": "Shows which kinds of shops and which districts are growing, and whether those shops stay active.", "problems": ["Active shops fell by a fifth overnight. Was the business shrinking?", "Which industries should sales target next?", "Tables of 400,000+ rows were too heavy for a free tool."], "built": ["Registrations and active shops by day, week and month, by district, area and industry", "Batched writes and a guard that stops a sheet at 9.5M of Google’s 10M cells", "Pre-built JSON, so the page loads in about a second"], "outcome": "Showed that an overnight “drop” of a fifth of active shops was a tracking change, in one afternoon.", "stack": ["SQL", "Metabase", "Google Apps Script", "Google Sheets", "JavaScript"], "n": 3, "live": true}, {"slug": "brokerage-analytics", "group": "Capital markets · practice project", "title": "Brokerage Performance Report", "line": "A Power BI report for a stock brokerage: turnover, clients and relationship managers.", "problems": ["Which managers really drive turnover?", "Which clients are trading more, and which are going quiet?", "How do deposits and withdrawals move each month?"], "built": ["Overview: turnover, net cash inflow, commission, active clients and managers", "A Pareto of managers by turnover, performance tiers and a branch-to-manager tree", "Client and manager pages with slicers, and quarter and month growth", "Trade volume by month and a client-by-month heat map"], "outcome": "Built to practise capital-markets analysis and DAX. It was not used in a live business.", "stack": ["Power BI", "DAX", "Power Query"], "n": 4, "live": false}];
+const still=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+const src=(c,i,t='')=>`media/${c.slug}/s${i}${t}.webp`;
+
+$('cases').innerHTML=CASES.map((c,k)=>`<article class="case" id="${c.slug}">
+ <div class="media"><div class="screen" data-k="${k}"><video muted loop playsinline preload="none" poster="media/${c.slug}/film-poster.jpg" aria-label="${esc(c.title)} walkthrough film"><source src="media/${c.slug}/film.mp4" type="video/mp4"></video><div class="bar"><i></i></div><div class="tools"><button class="ctrl pp" aria-label="Play or pause film">❚❚</button><button class="ctrl fs" aria-label="Full screen">⤢</button></div></div>
+ <div class="strip">${Array.from({length:c.n},(_,i)=>`<button data-k="${k}" data-i="${i+1}" aria-label="Open screen ${i+1} of ${c.n}"><img loading="lazy" src="${src(c,i+1,'-t')}" alt=""></button>`).join('')}</div></div>
+ <div class="spec"><span class="grp">${esc(c.group)}${c.live?' <span class="badge">· live, in daily use</span>':''}</span><h3>${esc(c.title)}</h3><p class="lead2">${esc(c.line)}</p>
+ <div class="out"><b>${c.live?'What changed':'What it is'}</b>${esc(c.outcome)}</div>
+ <details><summary>Problems and what I built</summary><h4>Problems it solves</h4><ul class="q">${c.problems.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
+ <h4>What I built</h4><ul>${c.built.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></details>
+ <div class="tags">${c.stack.map(s=>`<span>${esc(s)}</span>`).join('')}</div><a class="deep" href="work/${c.slug}.html">Read the case study →</a></div></article>`).join('');
+
+/* films: play when on screen, pause when not */
+const screens=[...document.querySelectorAll('.screen')];
+screens.forEach(s=>{const v=s.querySelector('video'),bar=s.querySelector('.bar i'),pp=s.querySelector('.pp');
+ const set=()=>{pp.textContent=v.paused?'▶':'❚❚';s.classList.toggle('paused',v.paused)};
+ v.addEventListener('timeupdate',()=>{bar.style.width=(v.duration?v.currentTime/v.duration*100:0)+'%'});
+ v.addEventListener('play',set);v.addEventListener('pause',set);
+ pp.onclick=()=>{s.dataset.user=v.paused?'':'1';v.paused?v.play():v.pause()};
+ s.querySelector('.fs').onclick=()=>{(v.requestFullscreen||v.webkitEnterFullscreen||(()=>{})).call(v)};
+ set();});
+const io=new IntersectionObserver(es=>es.forEach(e=>{const s=e.target,v=s.querySelector('video');
+ if(e.isIntersecting&&!still&&!s.dataset.user){v.preload='auto';v.play().catch(()=>{})}else if(!e.isIntersecting){v.pause()}}),{threshold:.55});
+screens.forEach(s=>io.observe(s));
+
+/* lightbox */
+const lb=$('lb');let cur=[0,1];
+const show=()=>{const c=CASES[cur[0]];$('lbi').src=src(c,cur[1]);$('lbi').alt=`${c.title}, screen ${cur[1]}`;$('lbt').textContent=`${c.title} · ${cur[1]} of ${c.n}`};
+document.addEventListener('click',e=>{const b=e.target.closest('.strip button');if(!b)return;cur=[+b.dataset.k,+b.dataset.i];show();lb.showModal()});
+const step=d=>{const n=CASES[cur[0]].n;cur[1]=(cur[1]-1+d+n)%n+1;show()};
+$('lbp').onclick=()=>step(-1);$('lbn').onclick=()=>step(1);$('lbx').onclick=()=>lb.close();
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+lb.addEventListener('keydown',e=>{if(e.key=='ArrowLeft')step(-1);if(e.key=='ArrowRight')step(1)});
+
+/* hero: one system at a time fills the background; the caption below names it */
+const REEL=[
+["collection-tracker","Who paid when, split by days past due","6×","refreshes a day"],
+["industry-signal","Which industries and districts grow, week by week","~1 s","page load"],
+["supplier-risk-grading","Every supplier graded A to D, with the action and the reason","16 steps","one read-only query"],
+["clicks-vs-leads","Where paid traffic leaks between the click and the lead","r = 0.92","same-day clicks to leads"],
+["sales-call-intelligence","Why shops buy, and why sales calls end early","51 → 11","pains mapped to needs"],
+["campaign-tracker","Tired ads flagged early, with the cause and the next step","~4 days","warning before forecast fatigue"],
+["daily-checkpoints","The whole growth funnel, read in five minutes","15 min","snapshots"],
+["brokerage-analytics","Which managers and clients drive turnover","71","managers compared"]];
+const bg=$('bg'),by=Object.fromEntries(CASES.map(c=>[c.slug,c])),per=6000;
+bg.innerHTML=REEL.map(([s],n)=>`<div class="sc">${[1,2].map(i=>`<div class="tile"><img alt="" ${n?'data-src':'src'}="media/hero/${s}-${i}.webp"></div>`).join('')}</div>`).join('');
+const scs=[...bg.children],load=n=>scs[n%scs.length].querySelectorAll('[data-src]').forEach(m=>{m.src=m.dataset.src;m.removeAttribute('data-src')});
+$('ticks').innerHTML=REEL.map(([s])=>`<button aria-label="Show ${esc(by[s].title)}"><i><b></b></i></button>`).join('');
+const ticks=[...$('ticks').children];let j=0,timer=null,playing=!still;
+const state=()=>{const p=playing?'running':'paused';ticks[j].querySelector('b').style.animationPlayState=p;scs[j].querySelectorAll('img').forEach(m=>m.style.animationPlayState=p);$('rp').textContent=playing?'❚❚':'▶';$('rp').setAttribute('aria-label',playing?'Pause background':'Play background')};
+const go=n=>{scs[j].classList.remove('on');j=(n+scs.length)%scs.length;load(j);load(j+1);scs[j].classList.add('on');
+ const [s,t,k,u]=REEL[j],c=by[s];$('rg').textContent=c.group+' · '+c.title;$('rt').textContent=t||c.line;$('rk').textContent=k;$('rs').textContent=u;$('rl').href='work/'+s+'.html';
+ ticks.forEach((b,q)=>{b.className=q<j?'done':q==j?'now-on':'';b.style.setProperty('--d',per/1000+'s')});state()};
+const tick=()=>{clearTimeout(timer);if(playing)timer=setTimeout(()=>{go(j+1);tick()},per)};
+$('rp').onclick=()=>{playing=!playing;go(j);tick()};
+ticks.forEach((b,q)=>b.onclick=()=>{go(q);tick()});
+const nav=document.querySelector('nav'),solid=()=>nav.classList.toggle('solid',scrollY>40);addEventListener('scroll',solid,{passive:true});solid();
+go(0);tick();
+
+/* architecture carousel */
+{
+const AX=[
+{t:"The route",h:"One route from raw data to a decision",l:"The live systems read production data through saved Metabase queries, ad APIs and team sheets. The brokerage report is a practice project in Power BI. Rules and SQL do the thinking; an LLM may only write words that code has checked.",
+ L:[{n:"Sources",s:"where facts start",N:[["s3","Production MySQL","read-only","Shops, invoices, payments, collections and call records from the product database."],["s1","Call transcripts","Bangla, overnight","Recorded sales calls, stored as text with call ID, agent, date and duration."],["s2","Meta Ads API","spend and results","Spend, impressions, clicks and results per ad, per day."],["s4","Team sheets","trackers","Registration, activation and sales trackers kept by each team."],["s5","Brokerage data","trades and cash","Client trades, deposits and withdrawals for the capital-markets report."]]},
+ {n:"Ingestion",s:"one door per source",N:[["i1","Metabase saved SQL","one place to edit","Risk grades, collections, sign-ups and the call system read data through saved Metabase queries. Changing a definition is one edit."],["i2","Apps Script fetchers","API and sheets","Batched pulls from the Meta API and team sheets, written by key so a re-run never duplicates."],["i3","Power BI model","brokerage only","Power Query and DAX for a brokerage practice report."]]},
+ {n:"Engine",s:"where the thinking happens",N:[["e1","Rules engine + SQL","explainable labels","Every label and number comes from a rule or a query that a person can read and check."],["e2","Guarded LLM layer","writes, never decides","The model writes sentences; code checks every number it quotes and drops lines that contradict the data."],["e3","Tests and self-repair","monitoring, retries","Readiness checks, retries and alerts, so most failures are fixed before anyone opens the page."]]},
+ {n:"Decisions",s:"what people use",N:[["o1","Leadership dashboards","7 AM, every day","One page per question, with the evidence one click away."],["o2","Campaign alerts","daily brief","At most six actions a day, each with the money at stake."],["o3","Content feed","stable IDs","Real customer language and pain points for the content team."],["o4","Risk grades","A to D, with action","A grade, a reason and a next step for every supplier."],["o5","Brokerage report","practice project","Turnover, managers and clients in Power BI."]]}],
+ E:[["s3","i1"],["s1","i1"],["s2","i2"],["s4","i2"],["s5","i3"],["i1","e1"],["i2","e1"],["e1","e2"],["e2","e3"],["e1","o1"],["e1","o2"],["e2","o3"],["e1","o4"],["i3","o5"]],K:[0,1,5,9,12,13]},
+{t:"Sales Call Intelligence",h:"Sales Call Intelligence: from calls to a 7 AM answer",l:"Six layers. Raw data never leaves the private store, and a privacy gate scrubs every line before the AI or the content team sees it.",
+ L:[{n:"Sources",s:"",N:[["a1","Call transcripts","recorded, transcribed","Every sales call, with call ID, agent, date and duration."],["a2","Sales data","sold and unsold shops","Sold and unsold shops each morning, joined to calls by shop."],["a3","WhatsApp chats","agent screenshots","Chat screenshots enter the same pipeline as calls."]]},
+ {n:"Ingestion",s:"",N:[["b1","Metabase questions","calls and sales","Call transcripts and sales come in through Metabase saved SQL, not code in scripts. Changing a definition is one edit."],["b2","Batched fetchers","row-loss safe","Pulls in batches, writes by key, compares row counts, so re-runs never duplicate."],["b3","OCR import","image to text","New screenshots are read, parsed into speaker and time, and appended once."]]},
+ {n:"Orchestration",s:"",N:[["c1","Main lane","ordered chain","Each step starts only when the one before is done. A lock stops two runs overlapping."],["c2","Raw lane","own trigger, own lock","Heavy pulls never slow the dashboard refresh."],["c3","Readiness check","06:50","Checks 11 steps and emails the owner the exact step that is missing."],["c4","Rescue window","07:10 to 08:30","Retries the first unfinished step, then stops and leaves the status visible."]]},
+ {n:"Private store",s:"",N:[["d1","Raw tabs","never hand-edited","One tab per source, so any number can be rebuilt."],["d2","Rules engine","51 pains, 11 needs","Bangla phrase rules label pains, needs and objection techniques; every label traces to its words."],["d3","Snapshots and logs","daily","A dated snapshot every morning and a log of every run."]]},
+ {n:"Privacy gate",s:"",N:[["p1","Scrub step","names, numbers out","Names, phone numbers, emails and long digit strings are removed before anything is shared."]]},
+ {n:"Outputs",s:"",N:[["f1","Web app","11 pages","For the COO, sales leads and team leads, with evidence behind every number."],["f2","Guarded AI","6 guardrails","An open-weight LLM writes the summary; code checks every number it quotes."],["f3","Content feed","38 tabs","Pains, needs, objections and quotes with stable IDs."],["f4","Directory","need to app link","Maps each need and pain to the feature and link to promote."]]}],
+ E:[["a1","b1"],["a2","b1"],["a3","b3"],["b1","c1"],["b2","c1"],["b2","c2"],["b3","c2"],["c1","d2"],["c2","d1"],["c3","d3"],["c4","d3"],["d1","p1"],["d2","p1"],["d2","f1"],["d3","f1"],["p1","f2"],["p1","f3"],["p1","f4"]],K:[0,3,7,12,15]},
+{t:"Supplier risk grading",h:"Supplier risk grading: 16 steps in one read-only query",l:"Four phases, in order. Every rule lives in one rules row, and every output column can be checked by hand against the invoices.",
+ L:[{n:"Source",s:"production, read-only",N:[["r1","Invoices","amount, credit days","Amount, start day, credit days and payment day."],["r2","Disbursements","invoice to supplier","Which supplier each invoice belongs to, joined on invoice number."],["r3","Collections","every payment","Every payment received, with discounts."]]},
+ {n:"Prepare",s:"steps 1 to 4",N:[["g1","Link supplier","step 1","Every invoice is tied to the supplier who must pay it back."],["g2","Effective due date","step 2","Start day plus credit days; Fridays and bank holidays move it forward."],["g3","Four check days","step 3","The book is rebuilt as it stood today, 7, 14 and 30 days ago."],["g4","90-day window","step 4","Last 90 days of due dates, plus unpaid debt up to 365 days."]]},
+ {n:"Measure",s:"steps 5 to 8",N:[["h1","Delay","step 5","Days between the effective due date and the payment."],["h2","Points per taka","step 6","On time is worth 1.00, 1 to 3 days 0.85, down to 0 at 15+ days. Recent invoices count more."],["h3","Supplier totals","step 7","Counts, money and delay buckets per supplier."],["h4","Credibility blend","step 8","(n × own + 5 × average) / (n + 5): a short history cannot look perfect by luck."]]},
+ {n:"Score",s:"steps 9 to 12",N:[["i1","R, F and M","step 9","Three scores from 1 to 5, piecewise-linear."],["i2","Score and trend","step 10","100 × ((0.3R + 0.3F + 0.4M) − 1) / 4, plus or minus 3 for trend."],["i3","Grade and caps","step 11","A 85+, B 60+, C 40+, D below. Thin history caps at B; deductions cap at C or D."],["i4","HOLD rule","step 12","Down is immediate; up must hold for 14 days."]]},
+ {n:"Decide",s:"steps 13 to 16",N:[["j1","Action ladder","step 13","Stop and collect, collect now, reduce, hold, or eligible for more. First yes wins."],["j2","Call list rank","step 14","Who to call first, by money and risk."],["j3","Behaviour flags","step 15","Named patterns and warning flags."],["j4","Explanation","step 16","One plain sentence that explains every value."]]},
+ {n:"Outputs",s:"every 4 hours",N:[["k1","Supplier table","72 columns","Every supplier with grade, action, reason and evidence."],["k2","Web app","who to call first","Grade mix, supplier drawer with verdict, history and invoices."],["k3","Explorer","what-if, sample data","Recalculates a grade live as inputs change."]]}],
+ E:[["r1","g1"],["r2","g1"],["r1","g2"],["r3","g3"],["g1","h3"],["g2","h1"],["g3","h1"],["g4","h2"],["h1","h2"],["h2","i1"],["h3","i1"],["h4","i2"],["i1","i2"],["i2","i3"],["i3","i4"],["i4","j1"],["i4","j2"],["i3","j3"],["i2","j4"],["j1","k1"],["j2","k2"],["j3","k2"],["j4","k1"],["j4","k3"]],K:[0,5,9,13,15,19]},
+{t:"Collection tracker",h:"Collection tracker: one definition of late",l:"The same due-date and delay rules as the risk grade, so the two never disagree. Totals are matched to the main system.",
+ L:[{n:"Source",s:"read-only",N:[["m1","Invoices","due amount","Due amount, start day and credit days."],["m2","Collections","payments, discounts","Every payment and discount, with its date."],["m3","Holiday calendar","Fridays, holidays","Days when nothing can be due."]]},
+ {n:"Logic",s:"SQL in Metabase",N:[["n1","Effective due date","shared rule","Start day plus credit days, moved past Fridays and holidays."],["n2","Days past due","per taka","Payment day minus due date; for unpaid money, its age today."],["n3","DPD buckets","0, 1-3, 4-6, 7-9, 10+","15+ days is the bank deduction line."],["n4","Rolling windows","30 days to all time","Each period compared with the one before."]]},
+ {n:"Measures",s:"",N:[["q1","Collected vs pending","by due date","What came in and what is still owed."],["q2","On-time rate","7-day rolling","Share paid on the due day, and within 3 days."],["q3","Ageing","1 to 120+ days","Overdue principal and late fees by age."],["q4","Cash by origin","today, old, early","Whether cash came from today's dues, older invoices or early payments."]]},
+ {n:"Outputs",s:"6 refreshes a day",N:[["u1","Banner and summary","one sentence","Key numbers with change, and a sentence a manager can repeat."],["u2","Charts","who paid when","Gauges, stacked DPD bars, trends, calendar."],["u3","Day view","any date","Any date opened with its invoices."],["u4","CSV export","for finance","Every table downloadable for reconciliation."]]}],
+ E:[["m1","n1"],["m3","n1"],["m2","n2"],["n1","n2"],["n2","n3"],["n1","n4"],["n3","q1"],["n2","q2"],["n3","q3"],["n4","q4"],["n4","q2"],["q1","u1"],["q2","u2"],["q3","u2"],["q4","u3"],["q1","u4"]],K:[0,3,4,8,12]}
+];
+const ax=$('ax');if(ax){
+const still=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+const tabs=$('axt'),rail=$('axr');let cur=0,auto=!still,t0=performance.now(),seen=false,hov=false;const PER=2750;
+AX.forEach((d,k)=>{tabs.insertAdjacentHTML('beforeend',`<button role="tab" aria-selected="${k==0}" aria-controls="axs${k}">${esc(d.t)}<i><b></b></i></button>`);
+ rail.insertAdjacentHTML('beforeend',`<div class="sl${k==0?' on':''}" id="axs${k}" role="tabpanel" aria-label="${esc(d.t)}"><div><h3>${esc(d.h)}</h3><p class="lede">${esc(d.l)}</p><svg role="img" aria-label="${esc(d.h)}"></svg></div><div class="det" aria-live="polite"></div></div>`)});
+const tb=[...tabs.children],sl=[...rail.children];
+const showDet=(k,nd,ly)=>{sl[k].querySelector('.det').innerHTML=`<small>${esc(ly)}</small><h4>${esc(nd[1])}</h4><p>${esc(nd[3])}</p><p class="hint">Click another block, or hover it to light up its flows.</p>`};
+const draw=k=>{const d=AX[k],svg=sl[k].querySelector('svg'),W=svg.clientWidth;if(!W)return;
+ const pos={},lay={};let s='',H;const vert=W<620;
+ const NH=vert?44:50,NG=12;
+ if(!vert){const n=d.L.length,maxR=Math.max(...d.L.map(l=>l.N.length));const cw=Math.min(190,(W-(n-1)*46)/n),gx=(W-cw)/(n-1);H=34+maxR*(NH+NG);
+  d.L.forEach((l,i)=>{const x=i*gx,h=l.N.length*(NH+NG)-NG,y0=34+(H-34-h)/2;s+=`<text class="lh" x="${x}" y="12">${esc(l.n)}</text>`+(l.s?`<text class="lh2" x="${x}" y="27">${esc(l.s)}</text>`:'');
+   l.N.forEach((nd,j)=>{pos[nd[0]]={x,y:y0+j*(NH+NG),w:cw,h:NH};lay[nd[0]]=[nd,l.n]})});}
+ else{let y=0;d.L.forEach(l=>{s+=`<text class="lh" x="0" y="${y+12}">${esc(l.n)}</text>`;y+=20;const per=2,cw=(W-10)/2;
+   l.N.forEach((nd,j)=>{const c=l.N.length==1?0:j%per;const w=l.N.length==1?W:cw;if(j%per==0&&j)y+=NH+8;pos[nd[0]]={x:c*(cw+10),y,w,h:NH};lay[nd[0]]=[nd,l.n]});y+=NH+30});H=y-10;}
+ svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.style.height=H+'px';
+ let ed='';d.E.forEach(([a,b],i)=>{const p=pos[a],q=pos[b];let dd;
+  if(p.x==q.x){const x1=p.x+p.w/2,y1=p.y+p.h,y2=q.y-4;dd=`M${x1} ${y1} L ${x1} ${y2}`}else if(!vert){const x1=p.x+p.w,y1=p.y+p.h/2,x2=q.x-6,y2=q.y+q.h/2,m=(x2-x1)*.5;dd=`M${x1} ${y1} C ${x1+m} ${y1}, ${x2-m} ${y2}, ${x2} ${y2}`}
+  else{const x1=p.x+p.w/2,y1=p.y+p.h,x2=q.x+q.w/2,y2=q.y-6,m=Math.max(14,(y2-y1)*.5);dd=`M${x1} ${y1} C ${x1} ${y1+m}, ${x2} ${y2-m}, ${x2} ${y2}`}
+  ed+=`<path class="eg" data-a="${a}" data-b="${b}" d="${dd}" marker-end="url(#ah${k})"/><path id="ax${k}e${i}" class="fl" data-a="${a}" data-b="${b}" d="${dd}" style="animation-delay:${-(i%5)*.2}s"/>`});
+ let tk='';if(!still)d.K.forEach((i,n)=>{tk+=`<circle class="tk" r="4.5"><animateMotion dur="${2.4+n%3*.4}s" begin="${-n*.7}s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".45 0 .55 1"><mpath href="#ax${k}e${i}"/></animateMotion></circle>`});
+ let nds='';Object.entries(pos).forEach(([id,p])=>{const nd=lay[id][0];nds+=`<g class="nd" tabindex="0" role="button" data-id="${id}" aria-label="${esc(nd[1])}: ${esc(nd[3])}"><rect x="${p.x}" y="${p.y}" width="${p.w}" height="${p.h}" rx="10"/><text x="${p.x+12}" y="${p.y+21}">${esc(nd[1])}</text><text class="s" x="${p.x+12}" y="${p.y+37}">${esc(nd[2])}</text></g>`});
+ svg.innerHTML=`<defs><marker id="ah${k}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="var(--co2)"/></marker></defs>${s}${ed}${tk}${nds}`;svg.querySelectorAll('.nd').forEach(g=>{const r=g.querySelector('rect'),mw=+r.getAttribute('width')-20;g.querySelectorAll('text').forEach(t=>{let x=t.textContent;while(x.length>3&&t.getComputedTextLength()>mw){x=x.slice(0,-1);t.textContent=x.trimEnd()+'…'}})});
+ const hl=id=>{svg.querySelectorAll('.eg,.fl').forEach(e=>{const on=id&&(e.dataset.a==id||e.dataset.b==id);e.classList.toggle('hot',!!on);e.classList.toggle('dim',!!id&&!on)})};
+ svg.querySelectorAll('.nd').forEach(g=>{const id=g.dataset.id,pick=()=>{svg.querySelectorAll('.nd').forEach(x=>x.classList.toggle('sel',x==g));showDet(k,lay[id][0],lay[id][1]);stop()};
+  g.addEventListener('click',pick);g.addEventListener('keydown',e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();pick()}});
+  g.addEventListener('mouseenter',()=>hl(id));g.addEventListener('mouseleave',()=>hl(null));g.addEventListener('focus',()=>hl(id));g.addEventListener('blur',()=>hl(null))});
+ const sel=sl[k].dataset.sel||d.L[1].N[0][0];const g=svg.querySelector(`.nd[data-id="${sel}"]`);if(g){g.classList.add('sel');showDet(k,lay[sel][0],lay[sel][1])}};
+const go=(n,user)=>{cur=(n+AX.length)%AX.length;rail.style.transform=`translateX(${-cur*100}%)`;sl.forEach((x,i)=>{x.classList.toggle('on',i==cur);x.inert=i!=cur});tb.forEach((b,i)=>b.setAttribute('aria-selected',i==cur));tabs.scrollTo({left:tb[cur].offsetLeft-tabs.offsetLeft-12,behavior:still?'auto':'smooth'});t0=performance.now();if(user)stop()};
+const stop=()=>{auto=false;$('axa').textContent='▶';$('axa').setAttribute('aria-label','Play diagrams');tb.forEach(b=>b.querySelector('b').style.width='0')};
+$('axa').onclick=()=>{auto=!auto;$('axa').textContent=auto?'❚❚':'▶';$('axa').setAttribute('aria-label',auto?'Pause diagrams':'Play diagrams');t0=performance.now()};
+if(!auto)stop();
+$('axp').onclick=()=>go(cur-1,1);$('axn').onclick=()=>go(cur+1,1);tb.forEach((b,i)=>b.onclick=()=>go(i,1));
+tabs.addEventListener('keydown',e=>{if(e.key=='ArrowRight'){go(cur+1,1);tb[cur].focus()}if(e.key=='ArrowLeft'){go(cur-1,1);tb[cur].focus()}});
+ax.addEventListener('mouseenter',()=>hov=true);ax.addEventListener('mouseleave',()=>hov=false);
+new IntersectionObserver(es=>seen=es[0].isIntersecting,{threshold:.4}).observe(ax);
+const tick=now=>{if(auto&&seen&&!hov&&!document.hidden){const p=(now-t0)/PER;tb[cur].querySelector('b').style.width=Math.min(p,1)*100+'%';if(p>=1){tb[cur].querySelector('b').style.width='0';go(cur+1)}}else t0=now-(parseFloat(tb[cur].querySelector('b').style.width)||0)/100*PER;requestAnimationFrame(tick)};
+new ResizeObserver(()=>AX.forEach((_,k)=>draw(k))).observe(rail);go(0);requestAnimationFrame(tick);
+}}
+}
+</script>
+</body>
+</html>
