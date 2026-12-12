@@ -29,40 +29,16 @@ img,video{max-width:100%;display:block}
 .band{padding-block:clamp(32px,5vw,80px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
 :focus-visible{outline:3px solid #ffb547;outline-offset:2px}
-nav{position:sticky;top:0;z-index:20;color:#fff;border-bottom:1px solid transparent;transition:background .25s,border-color .25s}nav.solid{background:rgba(7,11,26,.96);border-color:var(--nline)}nav a.cv{color:#fff;font-weight:600}
-nav .wrap{display:flex;gap:4px 22px;align-items:center;padding:0;height:56px}nav{padding:0 max(5vw,16px)}
-nav b{font-family:"Space Grotesk";font-size:17px;margin-right:auto;white-space:nowrap;flex:none}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--night) 88%,transparent);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);color:#fff;border-bottom:1px solid var(--nline)}
+nav .wrap{display:flex;gap:4px 22px;align-items:center;padding:0 max(5vw,16px);height:56px}
+nav b{font-family:"Space Grotesk";font-size:16px;margin-right:auto;white-space:nowrap;flex:none}
 nav .links{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none}
-nav a{flex:none;color:#c9d2ef;text-decoration:none;font-size:15px;padding:16px 0;white-space:nowrap}
+nav a{flex:none;color:#c9d2ef;text-decoration:none;font-size:16px;padding:16px 0;white-space:nowrap}
 nav a:hover{color:#fff}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid transparent;cursor:pointer;white-space:nowrap}
 .btn.p{background:var(--co);color:#fff}.btn.p:hover{background:#0d33bd}
 .btn.s{border-color:currentColor;color:inherit;background:transparent}
-.hero{position:relative;isolation:isolate;background:var(--night);color:#fff;padding:0 max(5vw,16px);margin-top:-57px;min-height:max(100svh,660px);display:flex;overflow:hidden}
-.hero>.wrap{position:relative;z-index:3;width:100%;display:flex;flex-direction:column;padding-top:clamp(96px,15svh,170px)}
-.hero h1{font-size:clamp(38px,4.6vw,68px);line-height:1.02;max-width:14ch}
-.hero h1,.hero .intro,.now strong{text-shadow:0 1px 14px rgba(7,11,26,.85)}.hero .intro{color:#e6ebfa;font-size:clamp(16px,1.25vw,19px);max-width:46ch;margin:20px 0 0}
 .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.hero .btn.s{background:rgba(7,11,26,.6);border-color:rgba(255,255,255,.55)}
-.bg,.bg .sc,.hero::before{position:absolute;inset:0}
-.bg{z-index:0}
-.bg .sc{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:repeat(10,minmax(0,1fr));gap:10px;opacity:0;visibility:hidden;transition:opacity .9s ease,visibility 0s .9s}
-.bg .sc.on{opacity:1;visibility:visible;transition:opacity .9s ease}
-.bg .tile{overflow:hidden;border-radius:12px;background:#111831}
-.bg .tile:nth-child(1){grid-area:1/7/11/13}.bg .tile:nth-child(2){grid-area:1/1/11/7}
-.bg img{width:100%;height:100%;object-fit:cover;object-position:top left}
-.bg img{transform:scale(1.14)}.bg .sc.on img{animation:px 8s linear both}.bg .sc.on .tile:nth-child(2) img{animation-name:py}
-@keyframes px{from{transform:scale(1.14) translateX(5%)}to{transform:scale(1.14) translateX(-5%)}}@keyframes py{from{transform:scale(1.14) translateY(5%)}to{transform:scale(1.14) translateY(-5%)}}
-.hero::before{content:"";z-index:1;pointer-events:none;background:linear-gradient(0deg,rgba(7,11,26,.96) 0,rgba(7,11,26,.88) 22%,rgba(7,11,26,0) 40%),linear-gradient(90deg,rgba(7,11,26,.84) 0,rgba(7,11,26,.8) 49%,rgba(7,11,26,.3) 54%,rgba(7,11,26,.08) 100%),linear-gradient(180deg,rgba(7,11,26,.9) 0,rgba(7,11,26,0) 16%)}
-.now{margin-top:auto;padding-top:36px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 32px;align-items:end}
-.now small{display:block;color:#a9bbff;font-size:14px;font-weight:500}
-.now strong{display:block;font:600 clamp(19px,1.9vw,26px)/1.2 "Space Grotesk";min-height:1.2em;margin-top:4px}
-.now .row{display:flex;gap:10px;align-items:center}
-.now .stat{font-size:13px;line-height:1.3;color:#ffcf87;text-align:right;margin-right:8px}.now .stat b{display:block;font:700 24px/1 "Space Grotesk";color:#ffb547;white-space:nowrap}
-.ticks{display:flex;gap:6px;margin-top:6px}
-.ticks button{flex:1;height:24px;padding:0;border:0;background:none;cursor:pointer}
-.ticks i{display:block;height:3px;border-radius:2px;background:rgba(255,255,255,.26);overflow:hidden}
-.ticks b{display:block;height:100%;width:0;background:#fff}.ticks .done b{width:100%}.ticks .now-on b{animation:fill var(--d,6s) linear forwards}
 @keyframes fill{to{width:100%}}
 .figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
 .figs div{padding:16px 14px 18px 0}
@@ -148,29 +124,139 @@ dialog img{width:100%;border-radius:10px}
 dialog .row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;color:#c3cbe6;font-size:15px}
 @media(max-width:1000px){.stories{grid-template-columns:repeat(2,minmax(0,1fr))}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:860px){.case,.case:nth-child(even),.head,.two{grid-template-columns:minmax(0,1fr)}.case:nth-child(even) .media{order:0}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){nav b{font-size:16px}nav .links{gap:16px;-webkit-mask:linear-gradient(90deg,#000 85%,transparent);mask:linear-gradient(90deg,#000 85%,transparent)}.hero::before{background:linear-gradient(180deg,rgba(7,11,26,.9) 0,rgba(7,11,26,.82) 50%,#070b1a 86%)}.hero>.wrap{padding-top:92px}.bg{bottom:22%}.bg .tile:nth-child(1){grid-area:1/1/7/13}.bg .tile:nth-child(2){grid-area:7/1/11/13}.now{grid-template-columns:minmax(0,1fr)}.now strong{min-height:3.6em}.now .stat{text-align:left;margin-right:auto}.ticks button{height:32px}.stories,.skills{grid-template-columns:minmax(0,1fr)}.tl div{grid-template-columns:minmax(0,1fr);gap:2px}.strip button{flex-basis:30%}.fig{min-height:430px}.screen .tools{opacity:1}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bg .sc.on img{animation:none}.bg .sc{transition:none}.ticks .now-on b{animation:none;width:100%}.tok{display:none}}
+@media(max-width:600px){nav b{font-size:16px}nav .links{gap:16px;-webkit-mask:linear-gradient(90deg,#000 85%,transparent);mask:linear-gradient(90deg,#000 85%,transparent)}.stories,.skills{grid-template-columns:minmax(0,1fr)}.tl div{grid-template-columns:minmax(0,1fr);gap:2px}.strip button{flex-basis:30%}.fig{min-height:430px}.screen .tools{opacity:1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tok{display:none}}
 .imp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.imp article{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px}.imp dl{margin:14px 0 0}.imp dt{font:600 13px Inter;color:var(--co2)}.imp dd{margin:2px 0 12px;font-size:15px}.imp article>p{font-size:14px;margin:0;border-top:1px solid var(--line);padding-top:12px}.imp+.out{background:var(--bg);margin-top:24px}.badge{color:var(--mute);font-weight:500}
 @media(max-width:1000px){.imp{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.imp{grid-template-columns:minmax(0,1fr)}}
+.hero{background:var(--night);color:#fff;padding-bottom:20px}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 56px;align-items:end;padding-bottom:28px}
+.hero p{color:#c3cbe6;font-size:16px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--nline);margin-top:0}
+.figs div{padding:16px 14px 18px 0}
+.figs b{display:block;font:600 clamp(24px,2.6vw,32px)/1.1 "Space Grotesk";white-space:nowrap}
+.figs span{font-size:13px;color:#98a3c7;display:block;margin-top:4px;line-height:1.4}
+.reel{position:relative;aspect-ratio:16/9;max-height:max(62svh,360px);width:100%;border-radius:16px 16px 0 0;overflow:hidden;background:#0b1126;border:1px solid var(--nline);border-bottom:0}
+.reel .sc{position:absolute;inset:0;padding:40px 14px 14px 29%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:8px;opacity:0;visibility:hidden;transition:opacity .6s ease,visibility 0s .6s}
+.reel .sc.on{opacity:1;visibility:visible;transition:opacity .6s ease}
+.reel .tile{position:relative;border-radius:10px;overflow:hidden;background:#111831;box-shadow:0 10px 30px -14px #000;transform:translateY(12px);opacity:0}
+.reel .tile:nth-child(1){grid-area:1/1/3/3}.reel .tile:nth-child(2){grid-area:1/3/2/4}.reel .tile:nth-child(3){grid-area:1/4/2/5}.reel .tile:nth-child(4){grid-area:2/3/3/5}.reel .tile:nth-child(5){grid-area:3/1/4/2}.reel .tile:nth-child(6){grid-area:3/2/4/5}.reel .tile:nth-child(5):last-child{grid-area:3/1/4/5}
+.reel .sc.on .tile{animation:pop .7s cubic-bezier(.22,1,.36,1) forwards;animation-delay:calc(var(--i)*70ms)}
+.reel .tile img{width:100%;height:100%;object-fit:cover;object-position:var(--o,top left)}
+.reel .sc.on .tile img{animation:pan 6s ease-out both}
+
+
+.reel .tile em{position:absolute;left:8px;top:8px;font:600 13px/1 Inter;font-style:normal;color:#0a0d18;background:var(--a,#7d97ff);padding:6px 9px;border-radius:999px;max-width:calc(100% - 16px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.reel .tile:not(:first-child) em{display:none}
+.reel .stat{position:absolute;right:10px;bottom:10px;z-index:2;background:#ffb547;color:#0a0d18;border-radius:12px;padding:8px 12px;font:600 13px/1.2 Inter;box-shadow:0 8px 24px -8px #000;opacity:0;transform:translateY(8px)}
+.reel .stat b{display:block;font:700 clamp(20px,2.2vw,30px)/1 "Space Grotesk"}
+.reel .sc.on .stat{animation:pop .6s cubic-bezier(.22,1,.36,1) .6s forwards}
+.reel .cap strong span{display:inline-block;opacity:0;transform:translateY(6px);animation:wd .5s cubic-bezier(.22,1,.36,1) forwards;animation-delay:calc(var(--w)*30ms)}
+@keyframes pop{to{transform:none;opacity:1}}
+
+@keyframes pan{from{transform:scale(1.04)}to{transform:scale(1)}}
+
+@keyframes wd{to{opacity:1;transform:none}}
+@keyframes push{from{transform:scale(1.02)}to{transform:scale(1.11)}}
+.reel .cap{position:absolute;z-index:3;left:0;top:0;bottom:0;width:31%;padding:56px clamp(16px,2.4vw,30px) clamp(16px,2.4vw,28px);background:linear-gradient(90deg,#070b1a 70%,rgba(7,11,26,0));display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:14px}.reel .cap .row{display:flex;gap:10px;align-items:center}
+.reel .cap div{margin-right:0}
+.reel .cap small{display:block;color:#9db2ff;font-size:13px;font-weight:500}
+.reel .cap strong{font:600 clamp(20px,2.6vw,32px)/1.12 "Space Grotesk";color:#fff;display:block;max-width:26ch}.reel .cap small{animation:cin .5s ease both}@keyframes cin{from{opacity:0;transform:translateY(8px)}}
+.reel::before{content:"";position:absolute;inset:0 0 auto 0;height:70px;background:linear-gradient(rgba(5,8,20,.55),transparent);z-index:1}.reel .ticks{position:absolute;z-index:4;top:16px;left:29%;right:14px;display:flex;gap:6px}
+.reel .ticks i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.22);overflow:hidden}
+.reel .ticks i b{display:block;height:100%;width:0;background:#fff}
+.reel .ticks i.done b{width:100%}
+.reel .ticks i.now b{animation:fill var(--d,13s) linear forwards}
+@keyframes fill{to{width:100%}}
+.index{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.index a{position:relative;display:block;border-radius:12px;overflow:hidden;aspect-ratio:16/10;background:var(--night);color:#fff;text-decoration:none}
+.index img{width:100%;height:100%;object-fit:cover;object-position:top;opacity:.78;transition:transform .5s ease,opacity .3s}
+.index a:hover img{transform:scale(1.05);opacity:.95}
+.index span{position:absolute;inset:auto 0 0 0;padding:28px 14px 12px;background:linear-gradient(transparent,rgba(5,8,20,.92));font:600 16px/1.2 "Space Grotesk"}
+.index small{display:block;font:500 13px Inter;color:#a9bbff;margin-bottom:2px}
+/* ===== v2 hero: the work is the backdrop ===== */
+.hero.v2{position:relative;overflow:hidden;background:var(--night);color:#fff;min-height:min(100svh,1000px);display:flex;align-items:flex-end;padding:120px max(5vw,16px) 28px}
+.hero.v2 .fg{position:relative;z-index:2;width:100%}
+.hero.v2 .intro{max-width:540px;padding-bottom:36px}
+.hero.v2 h1{font-size:clamp(38px,4vw,60px);line-height:1.02;letter-spacing:-.035em;margin:14px 0 18px;text-shadow:0 2px 30px rgba(0,0,0,.45)}
+.hero.v2 p{color:#cfd6ee;font-size:16px;max-width:52ch}
+.hero.v2 .eyebrow{display:inline-flex;align-items:center;gap:10px;font:500 13px Inter;color:#c9d2f0;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);padding:7px 14px;border-radius:999px;backdrop-filter:blur(10px)}
+.hero.v2 .eyebrow i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.18)}
+.hero.v2 .figs{border-top:1px solid rgba(255,255,255,.14);background:rgba(7,11,26,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:16px;padding:0 20px;border:1px solid rgba(255,255,255,.1)}
+.reel.bg{position:absolute;inset:0;aspect-ratio:auto;max-height:none;border:0;border-radius:0;background:#070b1a;z-index:0}
+.reel.bg::before{display:none}
+.reel.bg .sc{padding:0;gap:10px;inset:-10px;padding:0;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr))}
+.reel.bg .tile{border-radius:10px;filter:brightness(.78) saturate(.9)}
+.reel.bg .tile em{display:none}
+.reel.bg .stat{display:none}
+.hero.v2 .shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(120% 90% at 0% 70%,rgba(7,11,26,.94) 0%,rgba(7,11,26,.86) 30%,rgba(7,11,26,.5) 55%,rgba(7,11,26,.18) 80%),linear-gradient(0deg,rgba(7,11,26,.95) 0%,rgba(7,11,26,0) 28%),linear-gradient(180deg,rgba(7,11,26,.8),rgba(7,11,26,0) 16%)}
+.reel.bg .cap{position:absolute;z-index:3;left:auto;top:auto;right:calc(max(5vw,16px) + 18px);bottom:168px;width:min(360px,30vw);height:auto;background:rgba(10,14,32,.7);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:16px 18px 16px;display:flex;flex-direction:column;align-items:stretch;gap:12px;justify-content:flex-start}
+.reel.bg .cap strong{font-size:24px;max-width:none}
+.reel.bg .ticks{position:static;display:flex;gap:5px;margin:0}
+.reel.bg .cap .row{justify-content:space-between}
+@media(max-width:860px){.hero.v2{min-height:auto;padding-top:100px}.reel.bg .sc{inset:0;opacity:.55}.reel.bg .sc.on{opacity:.55}.hero.v2 .shade{background:linear-gradient(180deg,rgba(7,11,26,.7),rgba(7,11,26,.82) 40%,#070b1a 92%)}.reel.bg .cap{display:none}.hero.v2 .figs{padding:0 14px}}
+
+/* ===== v2.1 design rules: 2 bases + 1 pop, 5-step type scale, decisive contrast ===== */
+:root{--pop:#ffb547}
+.hero.v2 h1 .pop{font-style:normal;color:var(--pop)}
+.hero.v2 .ctas .btn.p{background:var(--pop);color:#070b1a;border-color:var(--pop)}
+.hero.v2 .ctas .btn.p:hover{background:#ffc66e}
+.reel.bg .cap .btn.p{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}
+.hero.v2 .eyebrow i{background:var(--pop);box-shadow:0 0 0 4px rgba(255,181,71,.18)}
+.hero.v2 .figs b{font-variant-numeric:tabular-nums}
+
+nav .navcv{flex:none;margin-left:8px;padding:7px 14px;border-radius:999px;background:var(--pop);color:#070b1a;font-weight:600;font-size:13px}
+nav .navcv:hover{color:#070b1a;background:#ffc66e}
+@media(max-width:700px){nav .links a[href="#how"],nav .links a[href="#experience"],nav .links a[href="#skills"]{display:none}}@media(max-width:420px){nav .links a[href="#work"]{display:none}nav .links{-webkit-mask:none;mask:none}}
+/* hero mosaic: 4 larger tiles, no repeats */
+.reel.bg .tile:nth-child(1){grid-area:1/1/3/3}
+.reel.bg .tile:nth-child(2){grid-area:1/3/2/5}
+.reel.bg .tile:nth-child(3){grid-area:2/3/3/5}
+.reel.bg .tile:nth-child(4){grid-area:3/1/4/5}
+.reel.bg .tile:nth-child(n+5){display:none}
+:root{--zone:light-dark(#f6f1e7,#111831)}
+@media(max-width:1000px){.index{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.reel.bg .ticks button{flex:1;height:24px;padding:0;border:0;background:none;cursor:pointer}
+.reel.bg .ticks i{display:block}
+.reel.bg .sc.t3 .tile:nth-child(1){grid-area:1/1/4/3}.reel.bg .sc.t3 .tile:nth-child(2){grid-area:1/3/2/5}.reel.bg .sc.t3 .tile:nth-child(3){grid-area:2/3/4/5}
+.reel.bg .cap strong{min-height:3.36em;font-size:22px}
+.hero.v2{margin-top:-57px}
+nav{background:rgba(7,11,26,.86)}
+.case:nth-of-type(n+4){display:none}.case .strip{display:none}
+#cases::before{content:"Three in depth. Every system has its own page: choose a tile above.";display:block;font:600 14px Inter;color:var(--mute);margin:8px 0 24px}
+@media(max-width:860px){.hero.v2 .intro{max-width:none;padding-bottom:28px}}
+@media(max-width:600px){.reel.bg .sc{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.reel .sc.on .tile,.reel .sc.on .tile img,.reel .cap strong span{animation:none;opacity:1;transform:none}.reel .ticks .now b{animation:none;width:100%}}
+nav{padding:0 max(5vw,16px)}nav .wrap{padding:0}
+.reel.bg{z-index:auto;overflow:visible}.hero.v2 .reel.bg .cap{right:max(5vw,16px,calc((100% - 1240px)/2))}
+@media(max-width:860px){.hero.v2 .figs{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){nav .links a[href="#impact"]{display:none}}
 </style>
 </head>
 <body>
-<nav aria-label="Main"><div class="wrap"><b><a href="#" style="color:#fff;padding:0">Amitav Biswas</a></b><div class="links"><a href="#how">How I build</a><a href="#work">Work</a><a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a><a class="cv" href="Amitav_Biswas_Analytics_Engineer_Resume.pdf">Resume</a></div></div></nav>
+<nav aria-label="Main"><div class="wrap"><b><a href="#" style="color:#fff;padding:0">Amitav Biswas</a></b><div class="links"><a href="#how">How I build</a><a href="#work">Work</a><a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div><a class="navcv" href="Amitav_Biswas_Analytics_Engineer_Resume.pdf">Resume</a></div></nav>
 
-<header class="hero"><div class="bg" id="bg" aria-hidden="true"></div><div class="wrap">
- <h1>Data and AI systems that tell a team what to fix every morning.</h1>
- <p class="intro">I’m Amitav, an analytics engineer in Dhaka, open to remote and relocation. I build the pipeline, the rules, the checked AI layer and the page a team opens every morning.</p>
- <div class="ctas"><a class="btn p" href="#work">See the work</a><a class="btn s" href="Amitav_Biswas_Analytics_Engineer_Resume.pdf">Resume (PDF)</a></div>
- <div class="now" role="group" aria-label="System shown in the background"><div><small id="rg"></small><strong id="rt"></strong></div>
-  <div class="row"><span class="stat"><b id="rk"></b><span id="rs"></span></span><a class="btn s" id="rl" href="#work">Open case study</a><button class="ctrl" id="rp" aria-label="Pause background">❚❚</button></div></div>
- <div class="ticks" id="ticks"></div>
- <div class="figs">
-  <div><b>7</b><span>systems in daily use at a fintech, built in my current role</span></div>
-  <div><b>600M+</b><span>ERP records a month moved through pipelines at PRAN-RFL</span></div>
-  <div><b>651</b><span>automated checks behind the sales call system</span></div>
-  <div><b>1 GB → 86 MB</b><span>peak memory of a failing query after I rebuilt it</span></div>
+<header class="hero v2" id="top">
+ <div class="reel bg" id="reel">
+  <div class="cap" role="group" aria-label="System shown in the background"><div class="ticks" id="ticks"></div><div><small id="rg"></small><strong id="rt"></strong></div>
+   <div class="row"><a class="btn p" id="rl" href="#work">Open case study</a>
+   <button class="ctrl" id="rp" aria-label="Pause background">❚❚</button></div></div>
  </div>
-</div></header>
+ <div class="shade" aria-hidden="true"></div>
+ <div class="wrap fg">
+  <div class="intro">
+   <span class="eyebrow"><i></i>Analytics engineer · Dhaka · open to global roles</span>
+   <h1>Data and AI systems that tell a team <em class="pop">what to fix</em> every morning.</h1>
+   <p>3 years across fintech, growth marketing, FMCG and manufacturing. I build the pipeline, the rules, the guarded AI layer and the screen leadership opens every morning, then check the numbers against the system of record.</p>
+   <div class="ctas"><a class="btn p" href="#work">Watch the work</a><a class="btn s" href="Amitav_Biswas_Analytics_Engineer_Resume.pdf">Resume (PDF)</a></div>
+  </div>
+  <div class="figs">
+   <div><b>7</b><span>systems in daily use, plus one practice project</span></div>
+   <div><b>600M+</b><span>ERP records a month moved through pipelines at PRAN-RFL</span></div>
+   <div><b>651</b><span>automated checks behind the sales call system</span></div>
+   <div><b>1 GB → 86 MB</b><span>peak memory after rebuilding a failing query</span></div>
+  </div>
+ </div>
+</header>
 
 <section class="band zone" id="how"><div class="wrap">
  <div class="head"><h2>How I build: architecture you can click through</h2><p class="note">The whole route and three of the systems, drawn layer by layer. Click any block to see what it does, or hover it to light up its connections.</p></div>
@@ -189,7 +275,8 @@ dialog .row{display:flex;justify-content:space-between;align-items:center;gap:10
 
 <section class="band" id="work"><div class="wrap">
  <div class="head"><h2>Seven live systems and one practice project</h2><p class="note">Every screen is a recording of the real tool, not a mock-up. Names on the screens, and amounts in the live tools, are covered. Open any screen full size.</p></div>
- <div id="cases"></div>
+ <div class="index" id="index"></div>
+ <div id="cases" style="margin-top:36px"></div>
 </div></section>
 
 <section class="band zone" id="impact"><div class="wrap">
@@ -270,27 +357,28 @@ lb.addEventListener('keydown',e=>{if(e.key=='ArrowLeft')step(-1);if(e.key=='Arro
 
 /* hero: one system at a time fills the background; the caption below names it */
 const REEL=[
-["collection-tracker","Who paid when, split by days past due","6×","refreshes a day"],
-["industry-signal","Which industries and districts grow, week by week","~1 s","page load"],
-["supplier-risk-grading","Every supplier graded A to D, with the action and the reason","16 steps","one read-only query"],
-["clicks-vs-leads","Where paid traffic leaks between the click and the lead","r = 0.92","same-day clicks to leads"],
 ["sales-call-intelligence","Why shops buy, and why sales calls end early","51 → 11","pains mapped to needs"],
+["supplier-risk-grading","Every supplier graded A to D, with the action and the reason","16 steps","one read-only query"],
+["industry-signal","Which industries and districts grow, week by week","~1 s","page load"],
+["collection-tracker","Who paid when, split by days past due","6×","refreshes a day"],
 ["campaign-tracker","Tired ads flagged early, with the cause and the next step","~4 days","warning before forecast fatigue"],
 ["daily-checkpoints","The whole growth funnel, read in five minutes","15 min","snapshots"],
+["clicks-vs-leads","Where paid traffic leaks between the click and the lead","r = 0.92","same-day clicks to leads"],
 ["brokerage-analytics","Which managers and clients drive turnover","71","managers compared"]];
-const bg=$('bg'),by=Object.fromEntries(CASES.map(c=>[c.slug,c])),per=6000;
-bg.innerHTML=REEL.map(([s],n)=>`<div class="sc">${[1,2].map(i=>`<div class="tile"><img alt="" ${n?'data-src':'src'}="media/hero/${s}-${i}.webp"></div>`).join('')}</div>`).join('');
-const scs=[...bg.children],load=n=>scs[n%scs.length].querySelectorAll('[data-src]').forEach(m=>{m.src=m.dataset.src;m.removeAttribute('data-src')});
+const PICK={"sales-call-intelligence": [1, 3, 2, 4], "supplier-risk-grading": [1, 3, 2, 4], "collection-tracker": [3, 1, 6, 2], "campaign-tracker": [1, 2, 3], "daily-checkpoints": [1, 3, 2], "clicks-vs-leads": [1, 3, 2, 4], "industry-signal": [1, 2, 3], "brokerage-analytics": [1, 2, 3, 4]};
+const reel=$('reel'),by=Object.fromEntries(CASES.map(c=>[c.slug,c])),per=5500;
+reel.insertAdjacentHTML('afterbegin',REEL.map(([s],n)=>`<div class="sc${PICK[s].length<4?' t3':''}" aria-hidden="true">${PICK[s].map((i,q)=>`<div class="tile" style="--i:${q}"><img alt="" ${n?'data-src':'src'}="media/${s}/s${i}.webp"></div>`).join('')}</div>`).join(''));
+const scs=[...reel.querySelectorAll('.sc')],load=n=>scs[n%scs.length].querySelectorAll('[data-src]').forEach(m=>{m.src=m.dataset.src;m.removeAttribute('data-src')});
 $('ticks').innerHTML=REEL.map(([s])=>`<button aria-label="Show ${esc(by[s].title)}"><i><b></b></i></button>`).join('');
 const ticks=[...$('ticks').children];let j=0,timer=null,playing=!still;
 const state=()=>{const p=playing?'running':'paused';ticks[j].querySelector('b').style.animationPlayState=p;scs[j].querySelectorAll('img').forEach(m=>m.style.animationPlayState=p);$('rp').textContent=playing?'❚❚':'▶';$('rp').setAttribute('aria-label',playing?'Pause background':'Play background')};
 const go=n=>{scs[j].classList.remove('on');j=(n+scs.length)%scs.length;load(j);load(j+1);scs[j].classList.add('on');
- const [s,t,k,u]=REEL[j],c=by[s];$('rg').textContent=c.group+' · '+c.title;$('rt').textContent=t||c.line;$('rk').textContent=k;$('rs').textContent=u;$('rl').href='work/'+s+'.html';
- ticks.forEach((b,q)=>{b.className=q<j?'done':q==j?'now-on':'';b.style.setProperty('--d',per/1000+'s')});state()};
+ const [s,t]=REEL[j],c=by[s];$('rg').textContent=c.group+' · '+c.title;$('rt').innerHTML=(t||c.line).split(' ').map((w,q)=>`<span style="--w:${q}">${esc(w)}</span>`).join(' ');$('rl').href='work/'+s+'.html';
+ ticks.forEach((b,q)=>{b.firstChild.className=q<j?'done':q==j?'now':'';b.style.setProperty('--d',per/1000+'s')});state()};
 const tick=()=>{clearTimeout(timer);if(playing)timer=setTimeout(()=>{go(j+1);tick()},per)};
 $('rp').onclick=()=>{playing=!playing;go(j);tick()};
 ticks.forEach((b,q)=>b.onclick=()=>{go(q);tick()});
-const nav=document.querySelector('nav'),solid=()=>nav.classList.toggle('solid',scrollY>40);addEventListener('scroll',solid,{passive:true});solid();
+$('index').innerHTML=CASES.map(c=>`<a href="work/${c.slug}.html"><img loading="lazy" src="media/${c.slug}/s1.webp" alt=""><span><small>${esc(c.group)}</small>${esc(c.title)}</span></a>`).join('');
 go(0);tick();
 
 /* architecture carousel */
