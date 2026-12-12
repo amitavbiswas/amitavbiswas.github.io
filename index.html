@@ -224,6 +224,13 @@ nav{padding:0 max(5vw,16px)}nav .wrap{padding:0}
 @media(max-width:860px){.hero.v2 .figs{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){nav .links a[href="#impact"]{display:none}}
 /* the old slide stays until the new one has arrived, so the hero never goes dark */
 .reel.bg .sc{z-index:0;transition:opacity .5s ease .7s,visibility 0s 1.2s}.reel.bg .sc.on{z-index:1;transition:none}.reel.bg .sc:not(.on) .tile{opacity:1;transform:none}
+/* plain reading layout below the hero */
+.spec .grp{color:var(--mute);font-weight:500}
+.out,.imp+.out{border-left:0;background:none;border-radius:0;padding:0;font-size:16px}.imp+.out{border-top:1px solid var(--ink);padding-top:16px;margin-top:36px;max-width:76ch}.out b{color:var(--ink);font-size:15px}
+.tags{gap:0}.tags span{border:0;border-radius:0;padding:0;font-size:14px;white-space:pre}.tags span:not(:last-child)::after{content:", "}
+.deep{border-radius:6px}
+.imp{gap:36px 32px}.imp article{background:none;border:0;border-top:1px solid var(--ink);border-radius:0;padding:16px 0 0}.imp dt{color:var(--ink)}.imp article>p{border-top:0;padding-top:0}
+.stories b{color:var(--ink)}.skills div.hl{background:none;color:inherit;border-radius:0;padding:0}.skills div.hl p{color:inherit}.skills div.hl h3{color:inherit}
 </style>
 </head>
 <body>
@@ -330,7 +337,7 @@ const src=(c,i,t='')=>`media/${c.slug}/s${i}${t}.webp`;
 $('cases').innerHTML=CASES.map((c,k)=>`<article class="case" id="${c.slug}">
  <div class="media"><div class="screen" data-k="${k}"><video muted loop playsinline preload="none" poster="media/${c.slug}/video-poster.jpg" aria-label="${esc(c.title)}, screens from the tool"><source src="media/${c.slug}/video.mp4" type="video/mp4"></video></div><div class="under"><button class="pp" type="button">Pause</button><button class="fs" type="button">Full screen</button></div>
  <div class="strip">${Array.from({length:c.n},(_,i)=>`<button data-k="${k}" data-i="${i+1}" aria-label="Open screen ${i+1} of ${c.n}"><img loading="lazy" src="${src(c,i+1,'-t')}" alt=""></button>`).join('')}</div></div>
- <div class="spec"><span class="grp">${esc(c.group)}${c.live?' <span class="badge">· live, in daily use</span>':''}</span><h3>${esc(c.title)}</h3><p class="lead2">${esc(c.line)}</p>
+ <div class="spec"><span class="grp">${esc(c.group)}${c.live?'<span class="badge">. Live, in daily use</span>':''}</span><h3>${esc(c.title)}</h3><p class="lead2">${esc(c.line)}</p>
  <div class="out"><b>${c.live?'What changed':'What it is'}</b>${esc(c.outcome)}</div>
  <details><summary>Problems and what I built</summary><h4>Problems it solves</h4><ul class="q">${c.problems.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
  <h4>What I built</h4><ul>${c.built.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></details>
