@@ -4,19 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amitav Biswas, Analytics Engineer</title>
-<meta name="description" content="Amitav Biswas, analytics engineer. Seven live data and AI systems for sales, marketing and lending teams, and one practice project, each with a film and a case study.">
-<meta property="og:type" content="website"><meta property="og:title" content="Amitav Biswas, Analytics Engineer"><meta property="og:description" content="Data and AI systems that tell a team what to fix every morning. Seven live systems and one practice project, each with a film and a case study."><meta property="og:image" content="https://amitavbiswas.github.io/media/hero/share.jpg"><meta property="og:url" content="https://amitavbiswas.github.io/"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#070b1a">
+<meta name="description" content="Amitav Biswas, analytics engineer. Seven live data and AI systems for sales, marketing and lending teams, and one practice project, each with a short video and a case study.">
+<meta property="og:type" content="website"><meta property="og:title" content="Amitav Biswas, Analytics Engineer"><meta property="og:description" content="Data and AI systems that tell a team what to fix every morning. Seven live systems and one practice project, each with a short video and a case study."><meta property="og:image" content="https://amitavbiswas.github.io/media/hero/share.jpg"><meta property="og:url" content="https://amitavbiswas.github.io/"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#070b1a">
 <link rel="canonical" href="https://amitavbiswas.github.io/"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Amitav Biswas", "jobTitle": "Analytics Engineer", "url": "https://amitavbiswas.github.io/", "address": {"@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD"}, "sameAs": ["https://www.linkedin.com/in/amitavbiswas", "https://github.com/amitavbiswas"], "knowsAbout": ["Analytics engineering", "SQL", "Power BI", "Metabase", "Google Apps Script", "Applied AI"]}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231240e0'/%3E%3Cpath d='M7 23 13 9h3l6 14h-3.600l-1.300-3.300h-5.300L10.500 23zm5.900-6.200h3.200l-1.600-4.200zM23 12h3v11h-3z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion with work underneath: a product launch page whose every claim is backed by a working screen
-   IDEA a screening room: each system is premiered as a short film, with its spec sheet beside the screen
-   PICTURE a full-width dark screen playing a showreel of the real tools, slow push-ins and crossfades
-   COLOUR night ink #070b1a for screens, white sheet for reading, cobalt #1240e0 leading, green and red only as data
-   TYPE Space Grotesk 600 display + Inter text
-   LAYOUT laptop: title and figures across the top, the screen full width beneath; phone: title, screen, buttons, figures */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0d0f14,#e8ecf8);--mute:light-dark(#4a5163,#a3acc4);--co:#1240e0;--co2:light-dark(#1240e0,#7d97ff);--zone:light-dark(#f1f4ff,#111831);--line:light-dark(#dfe4f3,#26304f);--night:#070b1a;--nline:#1f2a4a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -54,11 +48,9 @@ nav a:hover{color:#fff}
 .case h3{font-size:clamp(24px,2.6vw,32px);margin:6px 0 10px}
 .grp{font-size:14px;font-weight:600;color:var(--co2)}
 .lead2{font-size:17px;color:var(--mute)}
-.screen{position:relative;border-radius:14px;overflow:hidden;background:var(--night);aspect-ratio:16/9;box-shadow:0 1px 0 var(--line),0 18px 40px -24px rgba(7,11,26,.55)}
+.screen{border-radius:6px;overflow:hidden;background:#111;aspect-ratio:16/9;border:1px solid var(--line)}
+.under{display:flex;gap:20px;padding-top:8px}.under button{appearance:none;border:0;background:none;color:var(--mute);font:500 14px Inter,system-ui,sans-serif;padding:6px 0;cursor:pointer;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line)}.under button:hover{color:var(--ink)}
 .screen video,.screen>img{width:100%;height:100%;object-fit:cover}
-.screen .bar{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.15)}.screen .bar i{display:block;height:100%;width:0;background:#7d97ff}
-.screen .tools{position:absolute;right:12px;bottom:14px;display:flex;gap:8px;opacity:0;transition:opacity .2s}
-.screen:hover .tools,.screen:focus-within .tools,.screen.paused .tools{opacity:1}
 .strip{display:flex;gap:8px;margin-top:10px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
 .strip button{flex:0 0 calc((100% - 40px)/6);min-width:84px;aspect-ratio:16/9;padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;cursor:zoom-in;background:var(--night)}
 .strip button:hover{border-color:var(--co2)}
@@ -124,7 +116,7 @@ dialog img{width:100%;border-radius:10px}
 dialog .row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;color:#c3cbe6;font-size:15px}
 @media(max-width:1000px){.stories{grid-template-columns:repeat(2,minmax(0,1fr))}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:860px){.case,.case:nth-child(even),.head,.two{grid-template-columns:minmax(0,1fr)}.case:nth-child(even) .media{order:0}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){nav b{font-size:16px}nav .links{gap:16px;-webkit-mask:linear-gradient(90deg,#000 85%,transparent);mask:linear-gradient(90deg,#000 85%,transparent)}.stories,.skills{grid-template-columns:minmax(0,1fr)}.tl div{grid-template-columns:minmax(0,1fr);gap:2px}.strip button{flex-basis:30%}.fig{min-height:430px}.screen .tools{opacity:1}}
+@media(max-width:600px){nav b{font-size:16px}nav .links{gap:16px;-webkit-mask:linear-gradient(90deg,#000 85%,transparent);mask:linear-gradient(90deg,#000 85%,transparent)}.stories,.skills{grid-template-columns:minmax(0,1fr)}.tl div{grid-template-columns:minmax(0,1fr);gap:2px}.strip button{flex-basis:30%}.fig{min-height:430px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tok{display:none}}
 .imp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.imp article{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px}.imp dl{margin:14px 0 0}.imp dt{font:600 13px Inter;color:var(--co2)}.imp dd{margin:2px 0 12px;font-size:15px}.imp article>p{font-size:14px;margin:0;border-top:1px solid var(--line);padding-top:12px}.imp+.out{background:var(--bg);margin-top:24px}.badge{color:var(--mute);font-weight:500}
 @media(max-width:1000px){.imp{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.imp{grid-template-columns:minmax(0,1fr)}}
@@ -249,7 +241,7 @@ nav{padding:0 max(5vw,16px)}nav .wrap{padding:0}
    <span class="eyebrow"><i></i>Analytics engineer · Dhaka · open to global roles</span>
    <h1>Data and AI systems that tell a team <em class="pop">what to fix</em> every morning.</h1>
    <p>3 years across fintech, growth marketing, FMCG and manufacturing. I build the pipeline, the rules, the guarded AI layer and the screen leadership opens every morning, then check the numbers against the system of record.</p>
-   <div class="ctas"><a class="btn p" href="#work">Watch the work</a><a class="btn s" href="Amitav_Biswas_Analytics_Engineer_Resume.pdf">Resume (PDF)</a></div>
+   <div class="ctas"><a class="btn p" href="#work">See the work</a><a class="btn s" href="Amitav_Biswas_Analytics_Engineer_Resume.pdf">Resume (PDF)</a></div>
   </div>
   <div class="figs">
    <div><b>7</b><span>systems in daily use, plus one practice project</span></div>
@@ -336,7 +328,7 @@ const still=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)')
 const src=(c,i,t='')=>`media/${c.slug}/s${i}${t}.webp`;
 
 $('cases').innerHTML=CASES.map((c,k)=>`<article class="case" id="${c.slug}">
- <div class="media"><div class="screen" data-k="${k}"><video muted loop playsinline preload="none" poster="media/${c.slug}/film-poster.jpg" aria-label="${esc(c.title)} walkthrough film"><source src="media/${c.slug}/film.mp4" type="video/mp4"></video><div class="bar"><i></i></div><div class="tools"><button class="ctrl pp" aria-label="Play or pause film">❚❚</button><button class="ctrl fs" aria-label="Full screen">⤢</button></div></div>
+ <div class="media"><div class="screen" data-k="${k}"><video muted loop playsinline preload="none" poster="media/${c.slug}/video-poster.jpg" aria-label="${esc(c.title)}, screens from the tool"><source src="media/${c.slug}/video.mp4" type="video/mp4"></video></div><div class="under"><button class="pp" type="button">Pause</button><button class="fs" type="button">Full screen</button></div>
  <div class="strip">${Array.from({length:c.n},(_,i)=>`<button data-k="${k}" data-i="${i+1}" aria-label="Open screen ${i+1} of ${c.n}"><img loading="lazy" src="${src(c,i+1,'-t')}" alt=""></button>`).join('')}</div></div>
  <div class="spec"><span class="grp">${esc(c.group)}${c.live?' <span class="badge">· live, in daily use</span>':''}</span><h3>${esc(c.title)}</h3><p class="lead2">${esc(c.line)}</p>
  <div class="out"><b>${c.live?'What changed':'What it is'}</b>${esc(c.outcome)}</div>
@@ -344,14 +336,13 @@ $('cases').innerHTML=CASES.map((c,k)=>`<article class="case" id="${c.slug}">
  <h4>What I built</h4><ul>${c.built.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></details>
  <div class="tags">${c.stack.map(s=>`<span>${esc(s)}</span>`).join('')}</div><a class="deep" href="work/${c.slug}.html">Read the case study →</a></div></article>`).join('');
 
-/* films: play when on screen, pause when not */
+/* videos: play when on screen, pause when not */
 const screens=[...document.querySelectorAll('.screen')];
-screens.forEach(s=>{const v=s.querySelector('video'),bar=s.querySelector('.bar i'),pp=s.querySelector('.pp');
- const set=()=>{pp.textContent=v.paused?'▶':'❚❚';s.classList.toggle('paused',v.paused)};
- v.addEventListener('timeupdate',()=>{bar.style.width=(v.duration?v.currentTime/v.duration*100:0)+'%'});
+screens.forEach(s=>{const v=s.querySelector('video'),u=s.nextElementSibling,pp=u.querySelector('.pp');
+ const set=()=>{pp.textContent=v.paused?'Play':'Pause'};
  v.addEventListener('play',set);v.addEventListener('pause',set);
  pp.onclick=()=>{s.dataset.user=v.paused?'':'1';v.paused?v.play():v.pause()};
- s.querySelector('.fs').onclick=()=>{(v.requestFullscreen||v.webkitEnterFullscreen||(()=>{})).call(v)};
+ u.querySelector('.fs').onclick=()=>{(v.requestFullscreen||v.webkitEnterFullscreen||(()=>{})).call(v)};
  set();});
 const io=new IntersectionObserver(es=>es.forEach(e=>{const s=e.target,v=s.querySelector('video');
  if(e.isIntersecting&&!still&&!s.dataset.user){v.preload='auto';v.play().catch(()=>{})}else if(!e.isIntersecting){v.pause()}}),{threshold:.55});

@@ -2,7 +2,7 @@
 
 Portfolio: **https://amitavbiswas.github.io**
 
-Data and AI systems that tell a team what to fix every morning. Seven live systems and one practice project, each with a film and a case study.
+Data and AI systems that tell a team what to fix every morning. Seven live systems and one practice project, each with a short video and a case study.
 
 | Case study | Area |
 | --- | --- |
