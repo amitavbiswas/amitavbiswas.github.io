@@ -17,4 +17,4 @@ Data and AI systems that tell a team what to fix every morning. Seven live syste
 
 Names of people and shops, and loan amounts, are covered on every screen.
 
-[Resume (PDF)](https://amitavbiswas.github.io/Amitav_Biswas_Analytics_Engineer_Resume.pdf) | [LinkedIn](https://www.linkedin.com/in/amitavbiswas/)
+[Resume (PDF)](https://amitavbiswas.github.io/Amitav_Biswas_Resume.pdf) | [LinkedIn](https://www.linkedin.com/in/amitavbiswas/)
