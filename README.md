@@ -2,7 +2,7 @@
 
 Portfolio: **https://amitavbiswas.github.io**
 
-Data and AI systems that tell a team what to fix every morning. Seven live systems and one practice project, each with a short video and a case study.
+Data and AI systems that tell a team what to fix every morning. Seven live systems, one tested SQL project and one practice project, each with a case study.
 
 | Case study | Area |
 | --- | --- |
@@ -13,6 +13,7 @@ Data and AI systems that tell a team what to fix every morning. Seven live syste
 | [Daily Checkpoints](https://amitavbiswas.github.io/work/daily-checkpoints.html) | Growth funnel |
 | [Clicks vs Leads](https://amitavbiswas.github.io/work/clicks-vs-leads.html) | Paid media |
 | [Industry Signal](https://amitavbiswas.github.io/work/industry-signal.html) | Product usage |
+| [Growth and Usage Overview](https://amitavbiswas.github.io/work/growth-usage-overview.html) | Product analytics, sample data |
 | [Brokerage Analytics](https://amitavbiswas.github.io/work/brokerage-analytics.html) | Practice project |
 
 Names of people and shops, and loan amounts, are covered on every screen.
