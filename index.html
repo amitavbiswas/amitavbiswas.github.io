@@ -238,6 +238,25 @@ nav{padding:0 max(5vw,16px)}nav .wrap{padding:0}
 .reel.bg .cap{background:rgba(10,14,32,.9);backdrop-filter:none;-webkit-backdrop-filter:none;border-radius:10px}
 .ver{margin-top:12px;font-size:14px}
 #contact p a{display:inline-block;padding:4px 0}
+/* ===== v1.2: one real screen, dimmed, with one real finding lit up ===== */
+.hero.v2 .shade{background:linear-gradient(90deg,#070b1a 0%,#070b1a 36%,rgba(7,11,26,.7) 46%,rgba(7,11,26,0) 60%),linear-gradient(0deg,#070b1a 0%,rgba(7,11,26,0) 22%)}
+.hero.v2 p{font-size:18px;max-width:36ch}
+.hero.v2 .reel.bg .sc.lens{display:block;padding:0;inset:auto;right:-2vw;top:88px;width:60vw;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.1)}
+.lens img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lens .dim{filter:brightness(.36) saturate(.5)}
+.lens .lit{position:absolute;inset:0;clip-path:inset(50% 50% 50% 50%)}
+.lens.on .lit{clip-path:var(--c);transition:clip-path .9s cubic-bezier(.22,1,.36,1) .3s}
+.lens .box{position:absolute;border:2px solid var(--pop);border-radius:6px;opacity:0;transform:scale(1.06)}
+.lens.on .box{opacity:1;transform:none;transition:opacity .4s ease .8s,transform .5s cubic-bezier(.22,1,.36,1) .8s}
+.hero.v2 .reel.bg .cap{right:-2vw;left:auto;bottom:auto;top:calc(88px + 60vw*9/16 + 20px);width:60vw;background:none;border:0;border-radius:0;padding:0 calc(max(5vw,16px) + 2vw) 0 0;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:12px 24px}
+.hero.v2 .reel.bg .cap .ticks{grid-column:1/-1}
+.hero.v2 .reel.bg .cap strong{min-height:0;font:600 22px/1.25 "Space Grotesk";color:#fff}
+.hero.v2 .reel.bg .cap small{font-size:14px}
+.hero.v2 .reel.bg .cap .row{gap:12px}
+@media(prefers-reduced-motion:reduce){.lens .lit,.lens.on .lit{clip-path:var(--c);transition:none}.lens .box,.lens.on .box{opacity:1;transform:none;transition:none}}
+@media(max-width:860px){header.hero.v2{flex-direction:column;align-items:stretch}.hero.v2 .fg{display:contents}.hero.v2 .intro{order:1}.reel.bg{order:2;position:relative;inset:auto;margin:4px 0 24px}.hero.v2 .figs{order:3}.hero.v2 .shade{display:none}
+.hero.v2 .reel.bg .sc.lens{position:absolute;inset:0 0 auto 0;width:100%;right:auto;top:0}.hero.v2 .reel.bg .sc.lens:not(.on){opacity:0}.hero.v2 .reel.bg .sc.lens.on{opacity:1}
+.reel.bg{padding-top:56.25%}.hero.v2 .reel.bg .cap{display:grid;position:static;width:auto;top:auto;margin-top:16px;padding:0}.hero.v2 .reel.bg .cap strong{font-size:18px}}
 </style>
 </head>
 <body>
@@ -246,21 +265,21 @@ nav{padding:0 max(5vw,16px)}nav .wrap{padding:0}
 <header class="hero v2" id="top">
  <div class="reel bg" id="reel">
   <div class="cap" role="group" aria-label="System shown in the background"><div class="ticks" id="ticks"></div><div><small id="rg"></small><strong id="rt"></strong></div>
-   <div class="row"><a class="btn p" id="rl" href="#work">Open case study</a>
+   <div class="row"><a class="btn p" id="rl" href="#work">See how I built it</a>
    <button class="ctrl" id="rp" aria-label="Pause background">❚❚</button></div></div>
  </div>
  <div class="shade" aria-hidden="true"></div>
  <div class="wrap fg">
   <div class="intro">
    <h1>Data and AI systems that tell a team <em class="pop">what to fix</em> every morning.</h1>
-   <p>2.5+ years across digital products, lending, growth marketing, FMCG, manufacturing and retail. I build the pipeline, the rules, the guarded AI layer and the screen leadership opens every morning, then check the numbers against the system of record.</p>
+   <p>Every screen behind me is a real system I built. Each one answers one question a team asks every morning.</p>
    <div class="ctas"><a class="btn p" href="#work">See the work</a><a class="btn s" href="Amitav_Biswas_Resume.pdf">Resume (PDF)</a></div>
   </div>
   <div class="figs">
-   <div><b>7</b><span>systems in daily use, plus one practice project</span></div>
-   <div><b>600M+</b><span>ERP records a month moved through pipelines at PRAN-RFL</span></div>
-   <div><b>651</b><span>automated checks behind the sales call system</span></div>
-   <div><b>1 GB → 86 MB</b><span>peak memory after rebuilding a failing query</span></div>
+   <div><b>7</b><span>systems in daily use</span></div>
+   <div><b>600M+</b><span>ERP records a month, at PRAN-RFL</span></div>
+   <div><b>651</b><span>automated checks on one system</span></div>
+   <div><b>1 GB → 86 MB</b><span>after rebuilding one query</span></div>
   </div>
  </div>
 </header>
@@ -327,7 +346,7 @@ nav{padding:0 max(5vw,16px)}nav .wrap{padding:0}
 
 <footer class="band" id="contact"><div class="wrap two">
  <div><h2 style="color:#fff">Looking for an analytics engineer? Let’s talk.</h2><p style="margin-top:12px">Open to Analytics Engineer, BI Engineer and Senior Data Analyst roles, remote or with relocation.</p><div class="ctas"><a class="btn p" href="mailto:amitavbiswas0555@gmail.com">Email me</a><a class="btn s" style="color:#fff" href="https://www.linkedin.com/in/amitavbiswas/">LinkedIn</a></div></div>
- <div><p>Email: <a href="mailto:amitavbiswas0555@gmail.com">amitavbiswas0555@gmail.com</a></p><p>LinkedIn: <a href="https://www.linkedin.com/in/amitavbiswas/">linkedin.com/in/amitavbiswas</a></p><p>GitHub: <a href="https://github.com/amitavbiswas">github.com/amitavbiswas</a></p><p>Dhaka, Bangladesh (UTC+6)</p><p class="ver">v1.1 · 15 Dec 2026</p></div>
+ <div><p>Email: <a href="mailto:amitavbiswas0555@gmail.com">amitavbiswas0555@gmail.com</a></p><p>LinkedIn: <a href="https://www.linkedin.com/in/amitavbiswas/">linkedin.com/in/amitavbiswas</a></p><p>GitHub: <a href="https://github.com/amitavbiswas">github.com/amitavbiswas</a></p><p>Dhaka, Bangladesh (UTC+6)</p><p class="ver">v1.2 · 18 Dec 2026</p></div>
 </div></footer>
 
 <dialog id="lb" aria-label="Screen, full size"><img id="lbi" alt=""><div class="row"><button class="ctrl" id="lbp" aria-label="Previous screen">←</button><span id="lbt"></span><button class="ctrl" id="lbn" aria-label="Next screen">→</button><button class="ctrl" id="lbx" aria-label="Close">✕</button></div></dialog>
@@ -381,16 +400,18 @@ const REEL=[
 ["clicks-vs-leads","Where paid traffic leaks between the click and the lead","r = 0.92","same-day clicks to leads"],
 ["brokerage-analytics","Which managers and clients drive turnover","71","managers compared"]];
 const PICK={"sales-call-intelligence": [1, 3, 2, 4], "supplier-risk-grading": [1, 3, 2, 4], "collection-tracker": [3, 1, 6, 2], "campaign-tracker": [1, 2, 3], "daily-checkpoints": [1, 3, 2], "clicks-vs-leads": [1, 3, 2, 4], "industry-signal": [1, 2], "brokerage-analytics": [1, 2, 3, 4]};
-const reel=$('reel'),by=Object.fromEntries(CASES.map(c=>[c.slug,c])),per=5500;
-reel.insertAdjacentHTML('afterbegin',REEL.map(([s],n)=>`<div class="sc${PICK[s].length<4?' t'+PICK[s].length:''}" aria-hidden="true">${PICK[s].map((i,q)=>`<div class="tile" style="--i:${q}"><img alt="" ${n?'data-src':'src'}="media/${s}/s${i}.webp"></div>`).join('')}</div>`).join(''));
+const SPOT={"sales-call-intelligence":[6,20,46,6,"Hands-on demo came up in 47.4% of sales"],"supplier-risk-grading":[7,26,58,8,"47 of 185 suppliers need action now"],"industry-signal":[65,50,27,43,"4,561 registrations last week, up 1.4%"],"collection-tracker":[73,38,25,22,"On time in the last 7 days: 57.8%, down 7.6 points"],"campaign-tracker":[32,24,14,9,"12 creatives on the fatigue forecast"],"daily-checkpoints":[12,39,34,5,"Link CTR down 21.3% in 7 days"],"clicks-vs-leads":[3,29,34,5,"Best lead day: Mon 7 Dec, 188 leads from 3,773 clicks"],"brokerage-analytics":[37,26,26,22,"High performers 10.6bn turnover, low performers 2.8bn"]};
+const reel=$('reel'),by=Object.fromEntries(CASES.map(c=>[c.slug,c])),per=7000;
+reel.insertAdjacentHTML('afterbegin',REEL.map(([s],n)=>{const [l,tp,w,h]=SPOT[s],a=`${n?'data-src':'src'}="media/${s}/s1.webp"`;return `<div class="sc lens" aria-hidden="true"><img class="dim" alt="" ${a}><div class="lit" style="--c:inset(${tp}% ${100-l-w}% ${100-tp-h}% ${l}%)"><img alt="" ${a}></div><i class="box" style="left:${l}%;top:${tp}%;width:${w}%;height:${h}%"></i></div>`}).join(''));
 const scs=[...reel.querySelectorAll('.sc')],load=n=>scs[n%scs.length].querySelectorAll('[data-src]').forEach(m=>{m.src=m.dataset.src;m.removeAttribute('data-src')});
 $('ticks').innerHTML=REEL.map(([s])=>`<button aria-label="Show ${esc(by[s].title)}"><i><b></b></i></button>`).join('');
 const ticks=[...$('ticks').children];let j=0,timer=null,playing=!still;
 const state=()=>{const p=playing?'running':'paused';ticks[j].querySelector('b').style.animationPlayState=p;scs[j].querySelectorAll('img').forEach(m=>m.style.animationPlayState=p);$('rp').textContent=playing?'❚❚':'▶';$('rp').setAttribute('aria-label',playing?'Pause background':'Play background')};
 const go=n=>{scs[j].classList.remove('on');j=(n+scs.length)%scs.length;load(j);load(j+1);scs[j].classList.add('on');
- const [s,t]=REEL[j],c=by[s];$('rg').textContent=c.group+' · '+c.title;$('rt').innerHTML=(t||c.line).split(' ').map((w,q)=>`<span style="--w:${q}">${esc(w)}</span>`).join(' ');$('rl').href='work/'+s+'.html';
+ const [s,t]=REEL[j],c=by[s];$('rg').textContent=c.group+' · '+c.title;$('rt').textContent=SPOT[s][4];$('rl').href='work/'+s+'.html';
  ticks.forEach((b,q)=>{b.firstChild.className=q<j?'done':q==j?'now':'';b.style.setProperty('--d',per/1000+'s')});state()};
-const tick=()=>{clearTimeout(timer);if(playing)timer=setTimeout(()=>{go(j+1);tick()},per)};
+let seenHero=true;const tick=()=>{clearTimeout(timer);if(playing&&seenHero&&!document.hidden)timer=setTimeout(()=>{go(j+1);tick()},per)};
+new IntersectionObserver(es=>{const was=seenHero;seenHero=es[0].isIntersecting;if(seenHero&&!was){go(j);tick()}else if(!seenHero)clearTimeout(timer)}).observe(reel);document.addEventListener('visibilitychange',()=>{if(!document.hidden)go(j);tick()});
 $('rp').onclick=()=>{playing=!playing;go(j);tick()};
 ticks.forEach((b,q)=>b.onclick=()=>{go(q);tick()});
 $('index').innerHTML=CASES.map(c=>`<a href="work/${c.slug}.html"><img loading="lazy" src="media/${c.slug}/s1.webp" alt=""><span><small>${esc(c.group)}</small>${esc(c.title)}</span></a>`).join('');
