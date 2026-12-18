@@ -261,6 +261,9 @@ header.hero.v2{background:#fbf8f3;color:#14161c;min-height:auto;flex-direction:c
 .lens.on .lit{clip-path:var(--c);transition:clip-path .9s cubic-bezier(.22,1,.36,1) .5s}
 .lens .box{position:absolute;border:3px solid var(--pop);border-radius:6px;box-shadow:0 0 0 1px rgba(20,22,28,.45),0 10px 30px rgba(0,0,0,.22);opacity:0;transform:scale(1.06)}
 .lens.on .box{opacity:1;transform:none;transition:opacity .4s ease 1s,transform .5s cubic-bezier(.22,1,.36,1) 1s}
+.lens video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s ease;background:#14161c}
+.lens.vid video{opacity:1}
+.lens.on.vid .box{opacity:0;transition:opacity .3s ease}
 .hero.v2 .reel.bg .cap{display:grid;position:static;width:auto;margin-top:24px;background:none;border:0;border-radius:0;padding:0;backdrop-filter:none;-webkit-backdrop-filter:none;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:14px 24px;color:#14161c}
 .hero.v2 .reel.bg .cap .ticks{grid-column:1/-1}
 .hero.v2 .reel .ticks i{background:rgba(20,22,28,.14)}
@@ -423,8 +426,8 @@ const REEL=[
 ["brokerage-analytics","Which managers and clients drive turnover","71","managers compared"]];
 const PICK={"sales-call-intelligence": [1, 3, 2, 4], "supplier-risk-grading": [1, 3, 2, 4], "collection-tracker": [3, 1, 6, 2], "campaign-tracker": [1, 2, 3], "daily-checkpoints": [1, 3, 2], "clicks-vs-leads": [1, 3, 2, 4], "industry-signal": [1, 2], "brokerage-analytics": [1, 2, 3, 4]};
 const SPOT={"sales-call-intelligence":[6,20,46,6,"Hands-on demo came up in 47.4% of sales"],"supplier-risk-grading":[7,26,58,8,"47 of 185 suppliers need action now"],"industry-signal":[65,50,27,43,"4,561 registrations last week, up 1.4%"],"collection-tracker":[73,38,25,22,"On time in the last 7 days: 57.8%, down 7.6 points"],"campaign-tracker":[32,24,14,9,"12 creatives on the fatigue forecast"],"daily-checkpoints":[12,39,34,5,"Link CTR down 21.3% in 7 days"],"clicks-vs-leads":[3,29,34,5,"Best lead day: Mon 7 Dec, 188 leads from 3,773 clicks"],"brokerage-analytics":[37,26,26,22,"High performers 10.6bn turnover, low performers 2.8bn"]};
-const reel=$('reel'),by=Object.fromEntries(CASES.map(c=>[c.slug,c])),per=7000;
-reel.insertAdjacentHTML('afterbegin',REEL.map(([s],n)=>{const [l,tp,w,h]=SPOT[s],a=`${n?'data-src':'src'}="media/${s}/s1.webp"`;return `<div class="sc lens" aria-hidden="true"><img class="dim" alt="" ${a}><div class="lit" style="--c:inset(${tp}% ${100-l-w}% ${100-tp-h}% ${l}%)"><img alt="" ${a}></div><i class="box" style="left:${l}%;top:${tp}%;width:${w}%;height:${h}%"></i></div>`}).join(''));
+const reel=$('reel'),by=Object.fromEntries(CASES.map(c=>[c.slug,c])),per=11000;
+reel.insertAdjacentHTML('afterbegin',REEL.map(([s],n)=>{const [l,tp,w,h]=SPOT[s],a=`${n?'data-src':'src'}="media/${s}/s1.webp"`;return `<div class="sc lens" aria-hidden="true"><img class="dim" alt="" ${a}><div class="lit" style="--c:inset(${tp}% ${100-l-w}% ${100-tp-h}% ${l}%)"><img alt="" ${a}></div><i class="box" style="left:${l}%;top:${tp}%;width:${w}%;height:${h}%"></i><video muted loop playsinline preload="none" data-v="media/${s}/video.mp4"></video></div>`}).join(''));
 const stage=document.createElement('div');stage.className='stage';reel.prepend(stage);reel.querySelectorAll('.sc').forEach(e=>stage.append(e));
 const navEl=document.querySelector('nav'),heroEl=document.getElementById('top'),calm=matchMedia('(prefers-reduced-motion: reduce)'),wide=matchMedia('(min-width: 861px)');
 let grow=1;const fit=()=>{stage.style.transform='';grow=wide.matches&&!calm.matches?innerWidth/stage.offsetWidth:1;stage.style.marginBottom=((grow-1)*stage.offsetHeight)+'px';onScr()};
@@ -433,12 +436,13 @@ addEventListener('scroll',()=>requestAnimationFrame(onScr),{passive:true});addEv
 const scs=[...reel.querySelectorAll('.sc')],load=n=>scs[n%scs.length].querySelectorAll('[data-src]').forEach(m=>{m.src=m.dataset.src;m.removeAttribute('data-src')});
 $('ticks').innerHTML=REEL.map(([s])=>`<button aria-label="Show ${esc(by[s].title)}"><i><b></b></i></button>`).join('');
 const ticks=[...$('ticks').children];let j=0,timer=null,playing=!still;
-const state=()=>{const p=playing?'running':'paused';ticks[j].querySelector('b').style.animationPlayState=p;scs[j].querySelectorAll('img').forEach(m=>m.style.animationPlayState=p);$('rp').textContent=playing?'❚❚':'▶';$('rp').setAttribute('aria-label',playing?'Pause background':'Play background')};
+const state=()=>{const p=playing?'running':'paused';ticks[j].querySelector('b').style.animationPlayState=p;scs[j].querySelectorAll('img').forEach(m=>m.style.animationPlayState=p);$('rp').textContent=playing?'❚❚':'▶';$('rp').setAttribute('aria-label',playing?'Pause background':'Play background');vidCtl()};
+let vt=null;const vidCtl=()=>{clearTimeout(vt);scs.forEach((e,q)=>{if(q!==j){const v=e.querySelector('video');if(v)v.pause();e.classList.remove('vid')}});const e=scs[j],v=e.querySelector('video');if(!v||calm.matches)return;if(playing&&seenHero&&!document.hidden){if(e.classList.contains('vid'))v.play().catch(()=>{});else vt=setTimeout(()=>{if(!v.src)v.src=v.dataset.v;v.currentTime=0;v.play().then(()=>{if(scs[j]===e)e.classList.add('vid')}).catch(()=>{})},3200)}else v.pause()};
 const go=n=>{scs[j].classList.remove('on');j=(n+scs.length)%scs.length;load(j);load(j+1);scs[j].classList.add('on');
  const [s,t]=REEL[j],c=by[s];$('rg').textContent=c.group+' · '+c.title;$('rt').textContent=SPOT[s][4];$('rl').href='work/'+s+'.html';
  ticks.forEach((b,q)=>{b.firstChild.className=q<j?'done':q==j?'now':'';b.style.setProperty('--d',per/1000+'s')});state()};
-let seenHero=true;const tick=()=>{clearTimeout(timer);if(playing&&seenHero&&!document.hidden)timer=setTimeout(()=>{go(j+1);tick()},per)};
-new IntersectionObserver(es=>{const was=seenHero;seenHero=es[0].isIntersecting;if(seenHero&&!was){go(j);tick()}else if(!seenHero)clearTimeout(timer)}).observe(reel);document.addEventListener('visibilitychange',()=>{if(!document.hidden)go(j);tick()});
+var seenHero=true;const tick=()=>{clearTimeout(timer);if(playing&&seenHero&&!document.hidden)timer=setTimeout(()=>{go(j+1);tick()},per)};
+new IntersectionObserver(es=>{const was=seenHero;seenHero=es[0].isIntersecting;if(seenHero&&!was){go(j);tick()}else if(!seenHero){clearTimeout(timer);vidCtl()}}).observe(reel);document.addEventListener('visibilitychange',()=>{if(!document.hidden)go(j);else vidCtl();tick()});
 $('rp').onclick=()=>{playing=!playing;go(j);tick()};
 ticks.forEach((b,q)=>b.onclick=()=>{go(q);tick()});
 $('index').innerHTML=CASES.map(c=>`<a href="work/${c.slug}.html"><img loading="lazy" src="media/${c.slug}/s1.webp" alt=""><span><small>${esc(c.group)}</small>${esc(c.title)}</span></a>`).join('');
