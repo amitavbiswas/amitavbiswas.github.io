@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.2, 18 December 2026
+
+Small clean-up of the home page.
+
+- "every morning" in the headline shows at once instead of fading in from almost invisible.
+- Hero caption in normal case: the area and system names no longer shout in capitals.
+- The "Live, in daily use" note in the case list now follows a middle dot, not a stray full stop.
+- Back to v2.1: `git revert --no-edit v2.1..v2.2`, then push.
+
 ## v2.1, 18 December 2026
 
 The whole home page has a new design. The case-study pages, pictures and videos are unchanged.

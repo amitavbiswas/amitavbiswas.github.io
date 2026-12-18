@@ -253,8 +253,7 @@ nav .navcv{background:transparent!important;color:var(--ink)!important;border:1p
 .btn.s{background:transparent!important;color:var(--ink)!important;border:1px solid var(--ink)!important}
 .sh{padding:clamp(70px,9vw,130px) 0 0;background:var(--bg)}
 .sh-word{font-family:Jost,sans-serif;font-weight:200;font-size:clamp(40px,7.4vw,112px);letter-spacing:.22em;line-height:1.05;margin:0 max(5vw,16px);text-transform:lowercase;color:#3a3a3a;display:flex;flex-wrap:wrap;gap:0 .6em}
-.sh-word .w2{color:#e9e1d3;animation:shw 2.4s .6s ease forwards}
-@keyframes shw{to{color:#3a3a3a}}
+.sh-word .w2{color:#3a3a3a}
 .sh-kick{margin:22px max(5vw,16px) 0;font-size:18px;color:var(--mute);max-width:none;letter-spacing:.02em}
 .sh-frame{--pad:max(5vw,16px);position:relative;margin:clamp(28px,4vw,56px) 0 0;width:100%;height:min(78vh,760px);overflow:hidden;background:#1b1b1b;clip-path:inset(0 calc((1 - var(--s)) * var(--pad)) round calc((1 - var(--s)) * 6px));outline:none}
 .sh-v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;opacity:0;transition:opacity 1.2s cubic-bezier(.4,0,.2,1);transform:scale(calc(1.05 - var(--s) * .05))}.sh-v.on{opacity:1}
@@ -294,6 +293,9 @@ nav .navcv{background:transparent!important;color:var(--ink)!important;border:1p
 @media(max-width:860px){.sh-frame::after{background:linear-gradient(0deg,rgba(16,14,11,.96) 0%,rgba(16,14,11,.9) 52%,rgba(16,14,11,.3) 80%,rgba(16,14,11,0) 92%)}.sh-word{letter-spacing:.12em;font-size:12vw}.sh-frame{height:70vh}.sh-cap{top:auto;bottom:20px;transform:none;left:calc(var(--pad) + 14px);right:calc(var(--pad) + 14px)}.sh-nav{gap:14px;margin:14px 0 4px}.sh-cap strong{font-size:26px}.sh-intro .wrap{grid-template-columns:1fr}.sh-intro p,.sh-intro .ctas{grid-column:1}
 .sh-grid{grid-template-columns:1fr 1fr}.sh-grid .mid{grid-column:1/3;grid-row:auto;order:-1}.sh-grid .n.l,.sh-grid .n.r{grid-column:auto;text-align:left}}
 @media(prefers-reduced-motion:reduce){.sh-marq div{animation:none}.sh-word .w2{animation:none;color:#3a3a3a}.sh-cap.out small,.sh-cap.out strong,.sh-cap.out p,.sh-cap.out>a{transform:none}.sh-dash button.on i{animation:none;transform:scaleX(1)}.sh-v{transition-duration:.4s}}
+/* v2.2: calmer hero caption */
+.sh-cap small{text-transform:none;letter-spacing:.02em;font-size:15px}
+.sh-cap strong{text-transform:none;letter-spacing:0}
 </style>
 </head>
 <body>
@@ -401,7 +403,7 @@ const src=(c,i,t='')=>`media/${c.slug}/s${i}${t}.webp`;
 $('cases').innerHTML=CASES.map((c,k)=>`<article class="case" id="${c.slug}">
  <div class="media">${c.still?`<div class="screen"><img src="${src(c,1)}" alt="${esc(c.title)}, sample data"></div>`:`<div class="screen" data-k="${k}"><video muted loop playsinline preload="none" data-poster="media/${c.slug}/video-poster.jpg" aria-label="${esc(c.title)}, screens from the tool"><source src="media/${c.slug}/video.mp4" type="video/mp4"></video></div><div class="under"><button class="pp" type="button">Pause</button><button class="fs" type="button">Full screen</button></div>`}
  <div class="strip">${Array.from({length:c.n},(_,i)=>`<button data-k="${k}" data-i="${i+1}" aria-label="Open screen ${i+1} of ${c.n}"><img loading="lazy" src="${src(c,i+1,'-t')}" alt=""></button>`).join('')}</div></div>
- <div class="spec"><span class="grp">${esc(c.group)}${c.live?'<span class="badge">. Live, in daily use</span>':''}</span><h3>${esc(c.title)}</h3><p class="lead2">${esc(c.line)}</p>
+ <div class="spec"><span class="grp">${esc(c.group)}${c.live?'<span class="badge"> · Live, in daily use</span>':''}</span><h3>${esc(c.title)}</h3><p class="lead2">${esc(c.line)}</p>
  <div class="out"><b>${c.live?'What changed':'What it is'}</b>${esc(c.outcome)}</div>
  <details><summary>Problems and what I built</summary><h4>Problems it solves</h4><ul class="q">${c.problems.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
  <h4>What I built</h4><ul>${c.built.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></details>
