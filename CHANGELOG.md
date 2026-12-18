@@ -2,10 +2,17 @@
 
 ## v1.2, 18 December 2026
 
-- Hero: one real project screen at a time, dimmed, with one real finding on it lit up and outlined.
-- Hero: the caption is that finding, with "See how I built it".
-- Hero: shorter text under the headline and the four numbers.
-- Hero: the slideshow changes every 7 seconds and pauses when it is off screen or the tab is hidden.
+Only the hero changed. Everything below it is the same as v1.1.
+
+- New calm, light hero on a warm off-white background, inspired by a Bangladeshi real-estate website.
+- One short headline set big and light: "what to fix, every morning".
+- One large framed picture under it shows one real project screen at a time, with one real finding outlined in amber. The caption repeats that finding.
+- After about 3 seconds, that project's real screen recording fades in and plays.
+- The picture grows to the full width of the screen as you scroll.
+- Only one video loads at a time. The slideshow and video pause off screen, on a hidden tab and with the pause button. Visitors who turn off motion see still screens.
+- Shorter text under the headline and the four numbers.
+- Audit fixes: the headline reads correctly to screen readers, and every hero button shows a clear keyboard outline.
+- Back to v1.1: `git revert --no-edit v1.1..v1.2`, then push.
 
 ## v1.1, 15 December 2026
 
