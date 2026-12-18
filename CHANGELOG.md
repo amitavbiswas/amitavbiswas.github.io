@@ -1,5 +1,20 @@
 # Changelog
 
+## v2.1, 18 December 2026
+
+The whole home page has a new design. The case-study pages, pictures and videos are unchanged.
+
+- Warm cream, quiet editorial look inspired by a Bangladeshi real-estate website, with the Jost typeface.
+- Hero: a big, light line "what to fix every morning", then a full-width frame that plays the real screen recordings of seven systems. Each one fades into the next, and the next video loads before it is shown.
+- Hero controls: previous, pause and next buttons, progress dashes, arrow keys and swipe. It pauses off screen, on a hidden tab and on hover. Visitors who turn off motion see still posters.
+- The frame grows to full width as you scroll.
+- Plainer headings, no moving text band, and no letter-by-letter heading reveal.
+- Video posters in the work section load only when near the screen.
+- The version number is no longer shown on the page. Versions live only in git tags, releases and this file.
+- README redesigned with a picture of the new home page.
+- v2.0 was a preview only and was never live.
+- Back to v1.2: `git revert --no-edit v1.2..v2.1`, then push.
+
 ## v1.2, 18 December 2026
 
 Only the hero changed. Everything below it is the same as v1.1.
