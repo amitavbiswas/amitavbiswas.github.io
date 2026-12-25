@@ -1,5 +1,10 @@
 # Changelog
 
+## v4.1, 25 December 2026
+
+- New picture for link previews (LinkedIn, WhatsApp), matching the new home page.
+- Back to v4.0: `git revert --no-edit v4.0..v4.1`, then push.
+
 ## v4.0, 25 December 2026
 
 The home page now leads with business results instead of technical detail. The cream look, pictures and videos are the same.
