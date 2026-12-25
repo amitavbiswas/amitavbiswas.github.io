@@ -1,5 +1,19 @@
 # Changelog
 
+## v4.0, not published yet
+
+The home page now leads with business results instead of technical detail. The cream look, pictures and videos are the same.
+
+- New headline: "I find where a business loses money, then show the team what to fix".
+- New "What it changed" block: hours saved, fewer cancelled orders, ad warning, and the payment-options pattern. It replaces the technical counts.
+- New "What I did for each business" section: what was going wrong, what I did and what changed, for four companies.
+- Cases lead with the question each system answers. The tool name comes second, and the technology list is inside the details.
+- "How I build" and the toolkit moved near the end, under "For technical readers", closed until clicked. Old links to them still open them.
+- Contact opens with a question for a business owner, and still lists the roles.
+- Every case page has one line on what the business gets.
+- Back to v2.2 after publishing: `git revert --no-edit v2.2..v4.0`, then push.
+
+
 ## v2.2, 18 December 2026
 
 Small clean-up of the home page.
