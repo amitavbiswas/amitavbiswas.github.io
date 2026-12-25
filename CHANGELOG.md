@@ -9,6 +9,7 @@ The home page now leads with business results instead of technical detail. The c
 - New "What I solved, and what it saved" block with six results. It replaces the technical counts.
 - New "Skill set, by the job it does" near the top.
 - Small screens have one Menu button that opens every link.
+- The hero recording has no dark layer any more. Its text sits on a light panel beside it, or below it on small screens.
 - New "What I did for each business" section: what was going wrong, what I did and what changed, for four companies.
 - Cases lead with the question each system answers. The tool name comes second, and the technology list is inside the details.
 - "How I build" and the toolkit moved near the end, under "For technical readers", closed until clicked. Old links to them still open them.
