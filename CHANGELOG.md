@@ -1,6 +1,6 @@
 # Changelog
 
-## v4.0, not published yet
+## v4.0, 25 December 2026
 
 The home page now leads with business results instead of technical detail. The cream look, pictures and videos are the same.
 
