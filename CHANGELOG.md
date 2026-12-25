@@ -5,7 +5,10 @@
 The home page now leads with business results instead of technical detail. The cream look, pictures and videos are the same.
 
 - The headline stays "What to fix every morning", now in normal case, with a new line under it: "I find where a business loses money, then show the team what to fix".
-- New "What it changed" block: hours saved, fewer cancelled orders, ad warning, and the payment-options pattern. It replaces the technical counts.
+- New savings section with a licence cost example: Power BI Pro and Tableau Viewer list prices against dashboards built on Google Workspace.
+- New "What I solved, and what it saved" block with six results. It replaces the technical counts.
+- New "Skill set, by the job it does" near the top.
+- Small screens have one Menu button that opens every link.
 - New "What I did for each business" section: what was going wrong, what I did and what changed, for four companies.
 - Cases lead with the question each system answers. The tool name comes second, and the technology list is inside the details.
 - "How I build" and the toolkit moved near the end, under "For technical readers", closed until clicked. Old links to them still open them.
