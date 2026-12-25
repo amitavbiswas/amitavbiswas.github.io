@@ -327,22 +327,15 @@ nav .navcv{background:transparent!important;color:var(--ink)!important;border:1p
 @media(max-width:480px){.res{grid-template-columns:minmax(0,1fr);gap:24px}}
 @media(max-width:420px){nav .links a[href="#work"]{display:block}nav .links a[href="#results"],nav .links a[href="#contact"]{display:none}}
 .res h3{font-size:16px;color:var(--mute);margin-bottom:8px}.res b{margin-bottom:8px}
-.save{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 72px;align-items:center}.save h2{margin-bottom:20px}.save p{font-size:18px}
-.calc{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:28px}
-.calc label{display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:17px}.calc output{font-size:34px;line-height:1;font-variant-numeric:tabular-nums}
-.calc input{width:100%;height:44px;margin:4px 0 8px;accent-color:#6f6a14;cursor:pointer}
-.calc dl{margin:0}.calc dl div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0;border-top:1px solid var(--line)}
-.calc dt{font-size:16px;color:var(--mute)}.calc dd{margin:0;font-size:24px;font-variant-numeric:tabular-nums;white-space:nowrap}.calc .z dt{color:var(--ink)}.calc .z dd{color:#6f6a14}
-.calc .fine{font-size:14px;color:var(--mute);margin:8px 0 0}
 .sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}.sk article{border-top:1px solid var(--ink);padding-top:16px}.sk p{margin:8px 0 0;color:var(--mute)}
 /* small screens: every link sits behind one Menu button */
 .menu{display:none}
-@media(max-width:1000px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}.save{grid-template-columns:minmax(0,1fr)}
+@media(max-width:1000px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}
 .menu{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--ink);border-radius:999px;background:transparent;color:var(--ink);font:500 15px Jost,sans-serif;cursor:pointer}
 nav .links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;padding:8px max(5vw,16px) 16px;background:var(--bg);border-bottom:1px solid var(--line);max-height:calc(100dvh - 60px);overflow-y:auto;-webkit-mask:none!important;mask:none!important}
 nav.open .links{display:flex}nav .links a[href]{display:flex!important;align-items:center;min-height:48px;padding:0;font-size:18px;letter-spacing:0;text-transform:none;color:var(--ink);border-top:1px solid var(--line)}nav .links a:first-child{border-top:0!important}
 nav .wrap{gap:8px}nav .navcv{display:inline-flex;align-items:center;min-height:44px;margin-left:0}}
-@media(max-width:480px){.sk{grid-template-columns:minmax(0,1fr);gap:24px}.calc{padding:20px}.calc dd{font-size:20px}}
+@media(max-width:480px){.sk{grid-template-columns:minmax(0,1fr);gap:24px}}
 /* hero frame: text on its own light panel, nothing dark over the screen */
 .sh-frame{background:#eae1d1}.sh-frame::after{display:none}
 .sh-v{left:35%;width:65%;object-position:top left;transform:none}
@@ -354,6 +347,31 @@ nav .wrap{gap:8px}nav .navcv{display:inline-flex;align-items:center;min-height:4
 .sh-frame button:focus-visible,.sh-cap a:focus-visible{outline-color:var(--ink)}
 @media(max-width:860px){.sh-frame{height:auto}.sh-v{left:0;width:100%;height:56.25vw}
 .sh-cap{position:relative;left:auto;right:auto;top:auto;bottom:auto;width:auto;margin-top:56.25vw;padding:20px calc(var(--pad) + 16px) 20px}.sh-cap strong{font-size:26px;min-height:2.24em}}
+/* savings: the main section */
+#save{padding-block:clamp(64px,8vw,128px)}
+.savehead{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px 72px;align-items:end}
+.savehead h2{font-size:clamp(34px,4.4vw,64px);font-weight:300;line-height:1.08}.savehead p{font-size:19px;margin-bottom:12px}
+.stack{width:100%;border-collapse:collapse;margin-top:48px;text-align:left}
+.stack caption{text-align:left;font-size:21px;padding-bottom:16px}
+.stack th,.stack td{padding:20px 32px 20px 0;vertical-align:top;border-top:1px solid #d8cdb9;font-weight:400}
+.stack thead th{font-size:15px;color:#5b564e;padding-block:12px;border-top:0}
+.stack tbody th{font-size:24px;width:12%}.stack td:nth-child(2){color:#5b564e;width:20%}.stack td:nth-child(3){width:38%}.stack td:last-child{font-weight:500;padding-right:0}
+.stack tbody tr:last-child>*{border-bottom:1px solid #d8cdb9}
+.savecalc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:40px 72px;margin-top:64px;align-items:center}
+.savecalc h3{font-size:26px;margin-bottom:12px}
+.savecalc label{display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:17px;margin-top:24px}.savecalc output{font-size:38px;line-height:1;font-variant-numeric:tabular-nums}
+.savecalc input{width:100%;height:44px;margin:4px 0 12px;accent-color:#6f6a14;cursor:pointer}
+.yrs{display:flex;gap:8px}.yrs button{min-height:44px;padding:0 20px;border:1px solid #b9ad97;border-radius:999px;background:transparent;color:var(--ink);font:400 16px Jost,sans-serif;cursor:pointer}.yrs button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.bars>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;align-items:baseline;margin-bottom:28px}
+.bars b{font-weight:400;font-size:clamp(28px,2.8vw,42px);line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bars i{grid-column:1/3;height:12px;background:#e3d9c6;border-radius:2px;overflow:hidden}.bars em{display:block;height:100%;width:0;background:#8d7f67;transition:width .25s ease-out}
+.bars .z b{color:#6f6a14;font-size:clamp(22px,2.1vw,30px)}.bars .z em{width:0}
+.bars .fine{font-size:14px;color:#5b564e;margin:0}
+@media(max-width:1000px){.savehead,.savecalc{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.stack,.stack tbody,.stack tr,.stack th,.stack td,.stack caption{display:block;width:auto!important}
+.stack tr{border-top:1px solid #d8cdb9;padding:20px 0}.stack tbody th,.stack tbody td{border:0!important;padding:0}.stack td{margin-top:12px}.stack td::before{content:attr(data-l);display:block;font-size:14px;font-weight:400;color:#5b564e}
+.bars .z{grid-template-columns:minmax(0,1fr)}.bars .z i{grid-column:1}}
+@media(prefers-reduced-motion:reduce){.bars em{transition:none}}
 </style>
 </head>
 <body>
@@ -375,14 +393,22 @@ nav .wrap{gap:8px}nav .navcv{display:inline-flex;align-items:center;min-height:4
  </div>
 </header>
 
-<section class="band zone" id="save"><div class="wrap save">
- <div><h2>A daily dashboard does not need a paid seat for every person</h2>
-  <p>Many teams pay for a BI licence for each person who opens a report. Where the company already has Google Workspace, I build the dashboard, the alerts and the automation there with Google Apps Script, so there is no new software to buy.</p>
-  <p>The sales call, credit risk and marketing systems on this page run this way. When the data really needs Power BI, I build in Power BI.</p></div>
- <div class="calc"><label for="seats">How many people open the dashboard? <output id="seatn" for="seats">50</output></label>
-  <input type="range" id="seats" min="5" max="500" step="5" value="50">
-  <dl><div><dt>Power BI Pro, a year</dt><dd id="cpbi">$8,400</dd></div><div><dt>Tableau Viewer, a year</dt><dd id="ctab">$9,000</dd></div><div class="z"><dt>Extra licence with Apps Script, on Workspace you already pay for</dt><dd>$0</dd></div></dl>
-  <p class="fine">An example, not a saving I measured. List prices of $14 and $15 per person a month, paid yearly, before tax, checked in December 2026. Building and looking after any dashboard still takes paid time.</p></div>
+<section class="band zone" id="save"><div class="wrap">
+ <div class="savehead"><h2>A complete BI system, built in code, with no new software to buy</h2>
+  <div><p>For my current company I built the whole route from raw data to the morning decision with JavaScript, HTML, CSS and Google Apps Script, on tools it already had. With AI-assisted coding, 15+ dashboards were ready in my first seven weeks.</p>
+  <p>When the data really needs Power BI, I build in Power BI.</p></div></div>
+ <table class="stack"><caption>What each step replaces, and the decision it gives</caption><thead><tr><th scope="col">Step</th><th scope="col">Often bought</th><th scope="col">What I built</th><th scope="col">What the company gets</th></tr></thead><tbody><tr><th scope="row">Collect</th><td data-l="Often bought">A paid data connector</td><td data-l="What I built">Scheduled jobs that join two ad accounts, 9 team sheets and product data by date</td><td data-l="What the company gets">Everyone starts from the same figures</td></tr><tr><th scope="row">Check</th><td data-l="Often bought">A monitoring tool</td><td data-l="What I built">17 data flows checked every hour. Late ones restart by themselves and I get an email</td><td data-l="What the company gets">Old numbers are caught early, before people act on them</td></tr><tr><th scope="row">Decide</th><td data-l="Often bought">Hours of an analyst’s day</td><td data-l="What I built">Rules that grade every supplier A to D, rank the call list and keep ad actions to six a day</td><td data-l="What the company gets">Who to call, whose credit to cut, which ad to stop</td></tr><tr><th scope="row">Explain</th><td data-l="Often bought">A separate AI product</td><td data-l="What I built">AI writes the summary, and code checks every number before anyone reads it</td><td data-l="What the company gets">A manager can act without asking what it means</td></tr><tr><th scope="row">Show</th><td data-l="Often bought">A BI seat for each person</td><td data-l="What I built">Web dashboards written in HTML, CSS and JavaScript, opened in a normal browser</td><td data-l="What the company gets">The whole team can look, not only licence holders</td></tr></tbody></table>
+ <div class="savecalc">
+  <div><h3>What the seats alone would cost</h3><p>Move the slider to your team size. This counts only the licences to open a dashboard, not connectors, monitoring or AI tools.</p>
+   <label for="seats">People who open the dashboard <output id="seatn" for="seats">50</output></label>
+   <input type="range" id="seats" min="5" max="500" step="5" value="50">
+   <div class="yrs" role="group" aria-label="Period"><button type="button" data-y="1" aria-pressed="false">1 year</button><button type="button" data-y="3" aria-pressed="true">3 years</button><button type="button" data-y="5" aria-pressed="false">5 years</button></div></div>
+  <div class="bars" aria-live="polite">
+   <div><span>Tableau Viewer</span><b id="ctab"></b><i><em id="btab"></em></i></div>
+   <div><span>Power BI Pro</span><b id="cpbi"></b><i><em id="bpbi"></em></i></div>
+   <div class="z"><span>My build, on Google Workspace the company already pays for</span><b>$0 extra licence</b><i><em></em></i></div>
+   <p class="fine">An example, not a saving I measured. List prices of $15 and $14 per person a month, paid yearly, before tax, checked in December 2026. Building and looking after any dashboard still takes paid time.</p></div>
+ </div>
 </div></section>
 
 <section class="band" id="results"><div class="wrap">
@@ -400,7 +426,7 @@ nav .wrap{gap:8px}nav .navcv{display:inline-flex;align-items:center;min-height:4
 <section class="band zone" id="skillset"><div class="wrap">
  <div class="head"><h2>Skill set, by the job it does</h2><p class="note">The full list of tools is near the end of the page.</p></div>
  <div class="sk">
-  <article><h3>Dashboards without new licences</h3><p>Google Apps Script, Google Sheets and web dashboards</p></article>
+  <article><h3>BI systems without new licences</h3><p>JavaScript, HTML, CSS, Google Apps Script and Google Sheets, with AI-assisted coding</p></article>
   <article><h3>Work that runs by itself</h3><p>Google Workspace automation, Apps Script, Claude and n8n: scheduled reports, alerts and follow-ups</p></article>
   <article><h3>BI for bigger data</h3><p>Power BI, DAX, SSAS Tabular and Metabase</p></article>
   <article><h3>Numbers people can trust</h3><p>SQL on MySQL and SQL Server, Talend ETL, Python basics, and checks against the main system</p></article>
@@ -638,8 +664,10 @@ const ask=()=>{if(!rq)rq=requestAnimationFrame(grow)};addEventListener('scroll',
 {const n=document.querySelector('nav'),b=document.getElementById('menu'),set=o=>{n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu'};
 b.onclick=()=>set(!n.classList.contains('open'));document.addEventListener('click',e=>{if(e.target.closest('#navlinks a')||!e.target.closest('nav'))set(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&n.classList.contains('open')){set(false);b.focus()}})}
-/* licence cost example: list price x people x 12 months */
-{const r=document.getElementById('seats'),f=v=>'$'+v.toLocaleString('en-US'),up=()=>{const n=+r.value;document.getElementById('seatn').textContent=n;document.getElementById('cpbi').textContent=f(n*14*12);document.getElementById('ctab').textContent=f(n*15*12)};r.addEventListener('input',up);up()}
+/* licence cost example: list price x people x months; bars share one fixed scale per period */
+{const g=x=>document.getElementById(x),r=g('seats'),ys=[...document.querySelectorAll('.yrs button')];let y=3;
+const up=()=>{const n=+r.value,max=500*15*12*y;g('seatn').textContent=n;[['pbi',14],['tab',15]].forEach(([k,c])=>{const v=n*c*12*y;g('c'+k).textContent='$'+v.toLocaleString('en-US');g('b'+k).style.width=Math.max(1,v/max*100)+'%'})};
+r.addEventListener('input',up);ys.forEach(b=>b.onclick=()=>{y=+b.dataset.y;ys.forEach(o=>o.setAttribute('aria-pressed',o===b));up()});up()}
 /* links to a closed technical section open it first */
 {const op=()=>{const d=location.hash&&document.querySelector(location.hash);if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}};addEventListener('hashchange',op);op();
 addEventListener('load',()=>{const d=location.hash.length>1&&document.getElementById(location.hash.slice(1));if(d)d.scrollIntoView({behavior:'instant'})})}

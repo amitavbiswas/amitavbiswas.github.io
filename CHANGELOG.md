@@ -5,7 +5,7 @@
 The home page now leads with business results instead of technical detail. The cream look, pictures and videos are the same.
 
 - The headline stays "What to fix every morning", now in normal case, with a new line under it: "I find where a business loses money, then show the team what to fix".
-- New savings section with a licence cost example: Power BI Pro and Tableau Viewer list prices against dashboards built on Google Workspace.
+- New main section, "A complete BI system, built in code": five steps with what each one replaces and the decision it gives, plus a licence cost example (Power BI Pro and Tableau Viewer list prices, 1, 3 or 5 years).
 - New "What I solved, and what it saved" block with six results. It replaces the technical counts.
 - New "Skill set, by the job it does" near the top.
 - Small screens have one Menu button that opens every link.
