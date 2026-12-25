@@ -327,15 +327,14 @@ nav .navcv{background:transparent!important;color:var(--ink)!important;border:1p
 @media(max-width:480px){.res{grid-template-columns:minmax(0,1fr);gap:24px}}
 @media(max-width:420px){nav .links a[href="#work"]{display:block}nav .links a[href="#results"],nav .links a[href="#contact"]{display:none}}
 .res h3{font-size:16px;color:var(--mute);margin-bottom:8px}.res b{margin-bottom:8px}
-.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}.sk article{border-top:1px solid var(--ink);padding-top:16px}.sk p{margin:8px 0 0;color:var(--mute)}
 /* small screens: every link sits behind one Menu button */
 .menu{display:none}
-@media(max-width:1000px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:1000px){
 .menu{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--ink);border-radius:999px;background:transparent;color:var(--ink);font:500 15px Jost,sans-serif;cursor:pointer}
 nav .links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;padding:8px max(5vw,16px) 16px;background:var(--bg);border-bottom:1px solid var(--line);max-height:calc(100dvh - 60px);overflow-y:auto;-webkit-mask:none!important;mask:none!important}
 nav.open .links{display:flex}nav .links a[href]{display:flex!important;align-items:center;min-height:48px;padding:0;font-size:18px;letter-spacing:0;text-transform:none;color:var(--ink);border-top:1px solid var(--line)}nav .links a:first-child{border-top:0!important}
 nav .wrap{gap:8px}nav .navcv{display:inline-flex;align-items:center;min-height:44px;margin-left:0}}
-@media(max-width:480px){.sk{grid-template-columns:minmax(0,1fr);gap:24px}}
+@media(max-width:480px){}
 /* hero frame: text on its own light panel, nothing dark over the screen */
 .sh-frame{background:#eae1d1}.sh-frame::after{display:none}
 .sh-v{left:35%;width:65%;object-position:top left;transform:none}
@@ -423,17 +422,7 @@ nav .wrap{gap:8px}nav .navcv{display:inline-flex;align-items:center;min-height:4
  </div>
 </div></section>
 
-<section class="band zone" id="skillset"><div class="wrap">
- <div class="head"><h2>Skill set, by the job it does</h2><p class="note"><a href="#skills">See every tool I use</a></p></div>
- <div class="sk">
-  <article><h3>BI systems without new licences</h3><p>JavaScript, HTML, CSS, Google Apps Script and Google Sheets, with AI-assisted coding</p></article>
-  <article><h3>Work that runs by itself</h3><p>Google Workspace automation, Apps Script, Claude and n8n: scheduled reports, alerts and follow-ups</p></article>
-  <article><h3>BI for bigger data</h3><p>Power BI, DAX, SSAS Tabular and Metabase</p></article>
-  <article><h3>Numbers people can trust</h3><p>SQL on MySQL and SQL Server, Talend ETL, Python basics, and checks against the main system</p></article>
- </div>
-</div></section>
-
-<section class="band" id="business"><div class="wrap">
+<section class="band zone" id="business"><div class="wrap">
  <h2>What I did for each business</h2>
  <div class="biz">
   <article><h3>Small-business app and lending company<small>Now</small></h3><dl><div><dt>What was going wrong</dt><dd>Credit limits were set from memory, tired ads were found after the cost doubled, and nobody had time to hear thousands of sales calls.</dd></div><div><dt>What I did</dt><dd>Built seven systems that management, lending, sales and marketing use every day.</dd></div><div><dt>What changed</dt><dd>Late money is chased first, weak ads are flagged early, and sales managers have a ranked call list by 7 AM.</dd></div></dl></article>
@@ -443,13 +432,13 @@ nav .wrap{gap:8px}nav .navcv{display:inline-flex;align-items:center;min-height:4
  </div>
 </div></section>
 
-<section class="band zone" id="work"><div class="wrap">
+<section class="band" id="work"><div class="wrap">
  <div class="head"><h2>Cases: the question each system answers</h2><p class="note">Seven are live and used every day, with names and loan amounts covered. The last two are a SQL project on sample data and a practice project.</p></div>
  <div class="index" id="index"></div>
  <div id="cases" style="margin-top:36px"></div>
 </div></section>
 
-<section class="band" id="impact"><div class="wrap">
+<section class="band zone" id="impact"><div class="wrap">
  <div class="head"><h2>What changes for each team</h2></div>
  <div class="imp"><article><h3>Sales</h3><dl><dt>Before</dt><dd>A manager could listen to a few calls out of thousands.</dd><dt>Now</dt><dd>Open shops sorted hot, warm and cold, with the reason and next step. 11 agent gaps, each linked to the call.</dd><dt>What the business gets</dt><dd>The likeliest buyers are called first, with the right answer ready.</dd></dl><p><a href="work/sales-call-intelligence.html">Sales Call Intelligence</a> · <a href="work/clicks-vs-leads.html">Clicks vs Leads</a></p></article><article><h3>Marketing</h3><dl><dt>Before</dt><dd>70+ ads checked one by one. Fatigue noticed after cost had doubled.</dd><dt>Now</dt><dd>At most six actions a day, with the cause and a warning about four days ahead.</dd><dt>What the business gets</dt><dd>Budget leaves tired ads sooner, and a new ad can be ready in time.</dd></dl><p><a href="work/campaign-tracker.html">Campaign Performance Tracker</a> · <a href="work/clicks-vs-leads.html">Clicks vs Leads</a></p></article><article><h3>Content and product</h3><dl><dt>Before</dt><dd>Topics and features chosen by feel.</dd><dt>Now</dt><dd>51 customer pain points ranked weekly, in customers’ own words, each tied to a feature.</dd><dt>What the business gets</dt><dd>Ads, posts and features answer what shops really ask for.</dd></dl><p><a href="work/sales-call-intelligence.html">Sales Call Intelligence</a></p></article><article><h3>Lending and collections</h3><dl><dt>Before</dt><dd>Limits and call order decided from memory.</dd><dt>Now</dt><dd>A grade, a reason and one action per supplier, plus a ranked call list every four hours.</dd><dt>What the business gets</dt><dd>Late money is chased first, and reliable suppliers can be offered more credit.</dd></dl><p><a href="work/supplier-risk-grading.html">Supplier Risk Grading</a> · <a href="work/collection-tracker.html">Collection Tracker</a></p></article><article><h3>Field and growth</h3><dl><dt>Before</dt><dd>Areas and industries picked by habit.</dd><dt>Now</dt><dd>88,000+ sign-ups and daily activity by industry and district.</dd><dt>What the business gets</dt><dd>Effort can go to segments that grow, and to shops that signed up and went quiet.</dd></dl><p><a href="work/industry-signal.html">Industry Signal</a></p></article><article><h3>Leadership and finance</h3><dl><dt>Before</dt><dd>Six sheets, two ad accounts and reports that did not agree.</dd><dt>Now</dt><dd>One page each morning, and collection totals that match the main system.</dd><dt>What the business gets</dt><dd>Problems are raised the same day, with no second check.</dd></dl><p><a href="work/daily-checkpoints.html">Daily Check Points Hub</a> · <a href="work/collection-tracker.html">Collection Tracker</a></p></article></div>
  <div class="out"><b>What the calls show so far</b>Shops where the agent explained payment options bought 69.0% of the time, against 61.3% where nobody did. This is a pattern in recorded calls, not proof of cause. The effect on total sales is still being measured, so no revenue figure is claimed here.</div>
@@ -670,7 +659,7 @@ const up=()=>{const n=+r.value,max=500*15*12*y;g('seatn').textContent=n;[['pbi',
 r.addEventListener('input',up);ys.forEach(b=>b.onclick=()=>{y=+b.dataset.y;ys.forEach(o=>o.setAttribute('aria-pressed',o===b));up()});up()}
 /* a direct link to a section lands on it once everything has loaded */
 {
-addEventListener('load',()=>{const d=location.hash.length>1&&document.getElementById(location.hash.slice(1));if(d)d.scrollIntoView({behavior:'instant'})})}
+addEventListener('load',()=>{const d=location.hash.length>1&&document.getElementById(location.hash.slice(1));if(!d)return;const go=()=>d.scrollIntoView({behavior:'instant'});let moved=false;['wheel','touchstart','keydown','pointerdown'].forEach(e=>addEventListener(e,()=>{moved=true},{once:true,passive:true}));go();[300,900].forEach(t=>setTimeout(()=>{if(!moved)go()},t))})}
 /* work grid: posters load only when near the screen */
 {const ps=[...document.querySelectorAll('video[data-poster]')];const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.poster=e.target.dataset.poster;io2.unobserve(e.target)}}),{rootMargin:'900px 0px'});ps.forEach(v=>io2.observe(v))}
 
