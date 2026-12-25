@@ -4,7 +4,7 @@
 
 # Amitav Biswas, Analytics Engineer
 
-<p><b>I find where a business loses money, then show the team what to fix.</b><br>Seven live systems, one tested SQL project and one practice project, each with a case study.</p>
+<p><b>I show your team what to fix every morning.</b><br>Seven live systems, one tested SQL project and one practice project, each with a case study.</p>
 
 <p><a href="https://amitavbiswas.github.io">Open the website</a> &nbsp;·&nbsp; <a href="https://amitavbiswas.github.io/Amitav_Biswas_Resume.pdf">Resume (PDF)</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/amitavbiswas/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/amitavbiswas">GitHub</a></p>
 

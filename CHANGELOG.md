@@ -4,7 +4,7 @@
 
 The home page now leads with business results instead of technical detail. The cream look, pictures and videos are the same.
 
-- New headline: "I find where a business loses money, then show the team what to fix".
+- The headline is now a full sentence, "I show your team what to fix every morning", with the money message under it.
 - New "What it changed" block: hours saved, fewer cancelled orders, ad warning, and the payment-options pattern. It replaces the technical counts.
 - New "What I did for each business" section: what was going wrong, what I did and what changed, for four companies.
 - Cases lead with the question each system answers. The tool name comes second, and the technology list is inside the details.
