@@ -313,8 +313,8 @@ nav .navcv{background:transparent!important;color:var(--ink)!important;border:1p
 .biz dt{font-size:15px;color:var(--mute)}.biz dd{margin:4px 0 0}
 .biz dl div:last-child dd{font-weight:500}
 .tk-d{border-top:1px solid var(--line)}.tk-d:last-of-type{border-bottom:1px solid var(--line)}
-.tk-d>summary{display:flex;justify-content:space-between;align-items:center;min-height:64px;font-size:20px;cursor:pointer;list-style:none}
-.tk-d>summary::-webkit-details-marker{display:none}.tk-d>summary::after{content:"+";font-size:26px;font-weight:300}.tk-d[open]>summary::after{content:"\2212"}
+.tk-h{font-size:26px;padding:24px 0 16px}
+@media(max-width:600px){.skills div.hl{grid-column:auto}}
 .tk-d>div{padding:8px 0 40px}
 #contact h2{max-width:14em}
 .deep{background:var(--ink)!important;color:#fff!important;border-color:var(--ink)!important;border-radius:999px}
@@ -375,7 +375,7 @@ nav .wrap{gap:8px}nav .navcv{display:inline-flex;align-items:center;min-height:4
 </style>
 </head>
 <body>
-<nav aria-label="Main"><div class="wrap"><b><a href="#" style="color:#fff;padding:0">Amitav Biswas</a></b><button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button><div class="links" id="navlinks"><a href="#save">Savings</a><a href="#results">Results</a><a href="#skillset">Skills</a><a href="#business">Businesses</a><a href="#work">Cases</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div><a class="navcv" href="Amitav_Biswas_Resume.pdf">Resume</a></div></nav>
+<nav aria-label="Main"><div class="wrap"><b><a href="#" style="color:#fff;padding:0">Amitav Biswas</a></b><button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button><div class="links" id="navlinks"><a href="#save">Savings</a><a href="#results">Results</a><a href="#skills">Skills</a><a href="#business">Businesses</a><a href="#work">Cases</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div><a class="navcv" href="Amitav_Biswas_Resume.pdf">Resume</a></div></nav>
 
 
 
@@ -424,7 +424,7 @@ nav .wrap{gap:8px}nav .navcv{display:inline-flex;align-items:center;min-height:4
 </div></section>
 
 <section class="band zone" id="skillset"><div class="wrap">
- <div class="head"><h2>Skill set, by the job it does</h2><p class="note">The full list of tools is near the end of the page.</p></div>
+ <div class="head"><h2>Skill set, by the job it does</h2><p class="note"><a href="#skills">See every tool I use</a></p></div>
  <div class="sk">
   <article><h3>BI systems without new licences</h3><p>JavaScript, HTML, CSS, Google Apps Script and Google Sheets, with AI-assisted coding</p></article>
   <article><h3>Work that runs by itself</h3><p>Google Workspace automation, Apps Script, Claude and n8n: scheduled reports, alerts and follow-ups</p></article>
@@ -478,7 +478,7 @@ nav .wrap{gap:8px}nav .navcv{display:inline-flex;align-items:center;min-height:4
 
 <section class="band zone" id="tech"><div class="wrap">
  <div class="head"><h2>For technical readers</h2><p class="note">How the systems are built, the failures I fixed and the tools I use.</p></div>
- <details class="tk-d" id="how"><summary>How the systems are built</summary><div>
+ <div class="tk-d" id="how"><h3 class="tk-h">How the systems are built</h3><div>
  <div class="head"><h3>Layer by layer</h3><p class="note">The whole route and three of the systems, layer by layer. Click a block to see what it does.</p></div>
  <div class="ax" id="ax" role="region" aria-roledescription="carousel" aria-label="Architecture of my systems">
   <div class="tabs" role="tablist" id="axt"></div>
@@ -491,8 +491,8 @@ nav .wrap{gap:8px}nav .navcv{display:inline-flex;align-items:center;min-height:4
   <article><b>41 → 40.8</b><p>An AI summary called a fall a rise. Now code checks every number and drops any sentence that contradicts the data.</p></article>
   <article><b>1,044 → 203</b><p>Temporary tables on a shared production MySQL after restructuring a risk scorecard that kept failing. Peak memory 1 GB to 86 MB.</p></article>
  </div>
-</div></details>
- <details class="tk-d" id="skills"><summary>Tools I use</summary><div>
+</div></div>
+ <div class="tk-d" id="skills"><h3 class="tk-h">Tools I use</h3><div>
  <p class="note" style="margin-bottom:24px">Enterprise tools where the company has them. Where it doesn’t, the same systems on tools it already has.</p>
  <div class="skills">
   <div class="hl"><h3>Zero-licence BI and automation</h3><p>Google Sheets, Excel and Google Apps Script used as a full stack: scheduled API fetchers, self-repairing triggers, email alerts and web-app dashboards, with no new software to buy. The call-intelligence, risk and marketing systems here all run this way.</p></div>
@@ -504,7 +504,7 @@ nav .wrap{gap:8px}nav .navcv{display:inline-flex;align-items:center;min-height:4
   <div><h3>Domains</h3><p>Credit risk and collections, ad and funnel analytics, sales-call analytics, manufacturing and FMCG</p></div>
   <div><h3>Communication</h3><p>500,000+ YouTube views explaining technical topics; led 300+ international students from 60+ nations at Parul University (B.Tech CSE, 2023)</p></div>
  </div>
-</div></details>
+</div></div>
 </div></section>
 
 <footer class="band" id="contact"><div class="wrap two">
@@ -668,8 +668,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&n.classList.contain
 {const g=x=>document.getElementById(x),r=g('seats'),ys=[...document.querySelectorAll('.yrs button')];let y=3;
 const up=()=>{const n=+r.value,max=500*15*12*y;g('seatn').textContent=n;[['pbi',14],['tab',15]].forEach(([k,c])=>{const v=n*c*12*y;g('c'+k).textContent='$'+v.toLocaleString('en-US');g('b'+k).style.width=Math.max(1,v/max*100)+'%'})};
 r.addEventListener('input',up);ys.forEach(b=>b.onclick=()=>{y=+b.dataset.y;ys.forEach(o=>o.setAttribute('aria-pressed',o===b));up()});up()}
-/* links to a closed technical section open it first */
-{const op=()=>{const d=location.hash&&document.querySelector(location.hash);if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}};addEventListener('hashchange',op);op();
+/* a direct link to a section lands on it once everything has loaded */
+{
 addEventListener('load',()=>{const d=location.hash.length>1&&document.getElementById(location.hash.slice(1));if(d)d.scrollIntoView({behavior:'instant'})})}
 /* work grid: posters load only when near the screen */
 {const ps=[...document.querySelectorAll('video[data-poster]')];const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.poster=e.target.dataset.poster;io2.unobserve(e.target)}}),{rootMargin:'900px 0px'});ps.forEach(v=>io2.observe(v))}
