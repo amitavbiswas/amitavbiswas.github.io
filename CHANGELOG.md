@@ -1,5 +1,10 @@
 # Changelog
 
+## v4.2, 26 December 2026
+
+- Sales call count is now 33,000+ in every 15 days, matching the dashboard on the case page (33,016 calls, 26 Nov to 10 Dec).
+- Back to v4.1: `git revert --no-edit v4.1..v4.2`, then push.
+
 ## v4.1, 25 December 2026
 
 - New picture for link previews (LinkedIn, WhatsApp), matching the new home page.
